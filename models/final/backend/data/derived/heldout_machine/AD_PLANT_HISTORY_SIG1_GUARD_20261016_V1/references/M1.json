@@ -1,0 +1,72 @@
+{
+  "version": "own_history_bounded_common_v1",
+  "config": {
+    "minimum_reference_windows": 200,
+    "minimum_peers": 3,
+    "support_fraction": 0.6,
+    "consensus_fraction": 0.7,
+    "agreement_scales": 2.5,
+    "epsilon": 1e-09
+  },
+  "references": {
+    "H01": {
+      "center": -0.346,
+      "scale": 0.02223900000000002,
+      "count": 3214,
+      "retained": 3212,
+      "estimator": "MAD"
+    },
+    "H02": {
+      "center": -0.331,
+      "scale": 0.01334340000000001,
+      "count": 3162,
+      "retained": 3157,
+      "estimator": "MAD"
+    },
+    "H03": {
+      "center": -0.314,
+      "scale": 0.019273800000000015,
+      "count": 3167,
+      "retained": 3157,
+      "estimator": "MAD"
+    },
+    "H04": {
+      "center": -0.416,
+      "scale": 0.019273800000000015,
+      "count": 3141,
+      "retained": 3134,
+      "estimator": "MAD"
+    },
+    "H05": null,
+    "H06": {
+      "center": -0.284,
+      "scale": 0.01334340000000001,
+      "count": 3160,
+      "retained": 3105,
+      "estimator": "MAD"
+    },
+    "H07": {
+      "center": -0.349,
+      "scale": 0.019273800000000015,
+      "count": 3175,
+      "retained": 3153,
+      "estimator": "MAD"
+    },
+    "H08": null,
+    "H09": {
+      "center": -0.307,
+      "scale": 0.014826000000000013,
+      "count": 3239,
+      "retained": 3223,
+      "estimator": "MAD"
+    },
+    "H10": {
+      "center": -0.345,
+      "scale": 0.016308600000000013,
+      "count": 3255,
+      "retained": 3207,
+      "estimator": "MAD"
+    }
+  },
+  "central_cutoff": 3.5
+}

@@ -1,0 +1,40 @@
+Componenti e riferimenti UI
+===========================
+
+Le icone Phosphor regular sono distribuite sotto MIT; licenza originale in
+public/icons/LICENSE, provenienza in public/icons/NOTICE.txt.
+
+Le interazioni in uiverse-interactions.css adattano questi componenti Uiverse
+alla geometria, ai colori e agli stati da tastiera dei mockup PLANT:
+
+- Outline button — nikk7007 (https://uiverse.io/nikk7007/chatty-bulldog-58):
+  transizioni outline e feedback alla pressione, senza sweep decorativo.
+- Input — alexruix (https://uiverse.io/alexruix/jolly-emu-80): transizione di
+  bordo, sfondo e label durante hover/focus.
+- Tooltip — Mohammad-Rahme-576 (https://uiverse.io/Mohammad-Rahme-576/hard-starfish-64):
+  pannello ancorato, ombra e ingresso breve; adattato a un menu export accessibile
+  aperto con click o tastiera, senza animazioni periodiche né azioni sociali.
+
+Copyright - 2026 nikk7007 (Nikolas)
+
+Copyright - 2026 alexruix (Alex Ruiz)
+
+Copyright - 2026 Mohammad-Rahme-576
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

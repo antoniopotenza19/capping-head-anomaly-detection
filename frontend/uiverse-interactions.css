@@ -1,0 +1,19 @@
+/* Adapted from Uiverse components; attribution and MIT terms: THIRD_PARTY_NOTICES.txt. */
+.btn{position:relative;isolation:isolate;transition:background .18s cubic-bezier(.83,0,.17,1),border-color .18s,box-shadow .18s,transform .12s}
+.btn:not(.primary):hover,.btn:not(.primary):focus-visible{background:#074771;border-color:#05bbef;box-shadow:inset 0 0 13px #00a9ed15,0 0 0 1px #00a6ff18}
+.btn:not(:disabled):active{transform:scale(.98);filter:brightness(.94)}
+.btn.primary:hover,.btn.primary:focus-visible{box-shadow:0 0 0 3px #008cff22,0 4px 16px #008cff35}
+select,input:not([type=checkbox]),.period-control summary>b{transition:border-color .22s cubic-bezier(.25,.01,.25,1),background .18s,color .22s}
+label:hover select,label:hover input,.period-control summary:hover>b{border-color:#2679a7;background:#062438}
+label:focus-within{color:#5bdcff}select:focus-visible,input:focus-visible{border-color:#04bcf1;box-shadow:0 0 0 3px #00bfff1a;outline-offset:1px}
+.export-menu{position:relative}.export-menu>summary{list-style:none;cursor:pointer}.export-menu>summary::-webkit-details-marker{display:none}
+.export-menu[open]>summary{margin:0;box-shadow:0 0 0 3px #008cff22}
+.export-popover{position:absolute;right:0;top:calc(100% + 9px);z-index:40;width:244px;padding:7px;background:#08283e;border:1px solid #0a83c5;border-radius:7px;box-shadow:0 14px 32px #0008;animation:export-reveal .16s ease-out}
+.export-popover>a,.export-popover>button{display:flex;align-items:center;gap:11px;width:100%;padding:12px;border:0;background:transparent;color:#e8f4ff;border-radius:4px;text-align:left;font-size:12px;cursor:pointer}
+.export-popover>a:hover,.export-popover>button:hover,.export-popover>a:focus-visible,.export-popover>button:focus-visible{background:#074d78}
+.export-popover .icon{width:19px;height:19px}.export-popover small{font-size:10px;margin-top:3px}.export-popover>p{border-top:1px solid #1b4560;padding:8px 10px 3px;font-size:10px;margin:3px 0}
+.metric-icon{transition:box-shadow .2s}.metric:hover .metric-icon{box-shadow:0 0 22px #0075ff22}
+.head-selection input{accent-color:#00b4ee;width:16px;height:16px}.head-selection label{padding:6px 8px;border:1px solid #1a4661;border-radius:4px}.head-selection label:has(input:checked){background:#063e60;border-color:#00a4ec}
+@keyframes export-reveal{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.btn,select,input,.metric-icon{transition:none}.export-popover{animation:none}.btn:active{transform:none}}
+@media(max-width:540px){.export-menu .export-popover{width:230px}.btn{min-height:34px}.row-actions .btn,.table-wrap .btn{min-height:30px}}

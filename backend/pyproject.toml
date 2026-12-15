@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plant-analytics-backend"
+version = "0.1.0"
+license = { text = "MIT" }
+description = "Backend analytics and anomaly detection platform for rotary capping machines."
+requires-python = ">=3.11"
+authors = [{ name = "Antonio Potenza" }]
+dependencies = [
+  "duckdb>=1.1.3",
+  "fastapi>=0.115.0",
+  "joblib>=1.4.0",
+  "numpy>=2.0.0",
+  "polars>=1.12.0",
+  "pydantic-settings>=2.6.0",
+  "PyYAML>=6.0.2",
+  "pyarrow>=17.0.0",
+  "scikit-learn>=1.5.0",
+  "uvicorn[standard]>=0.32.0",
+]
+
+[project.optional-dependencies]
+ml = [
+  "pandas>=2.2",
+  "psutil>=5.9",
+  "torch>=2.5",
+]
+dev = [
+  "black>=24.10.0",
+  "httpx>=0.27.2",
+  "pytest>=8.3.3",
+  "ruff>=0.7.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N", "S", "C4", "SIM"]
+ignore = ["S101", "B008", "S608"]
+
+# Frozen G-run sources keep the bytes pinned by the freeze hashes. Two of them import
+# experiment scripts that now exist only in Git history, so their import order is not checked.
+[tool.ruff.lint.per-file-ignores]
+"app/analytics/final_campaign.py" = ["I001"]
+"app/analytics/calibration_rule_v2.py" = ["E501"]
+"app/analytics/m0_normalization_challenge.py" = ["B007", "E501"]
+"app/analytics/machine_status_metrics.py" = ["C408"]
+"app/ml/multisignal_pca.py" = ["I001"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests_final"]

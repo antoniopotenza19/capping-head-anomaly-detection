@@ -1,0 +1,1 @@
+Phosphor Icons, regular style. MIT license. Source: https://github.com/phosphor-icons/core/tree/main/assets/regular . Downloaded 2026-09-24. Original LICENSE included.

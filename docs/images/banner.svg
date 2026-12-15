@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-label="Capping-head anomaly detection: shared masked autoencoder with bounded common-shift compensation">
+<rect width="100%" height="100%" rx="18" fill="#1C3542"/>
+<circle cx="1040" cy="190" r="128" fill="none" stroke="#2E4D5D" stroke-width="3"/>
+<circle cx="1040" cy="190" r="57.6" fill="none" stroke="#2E4D5D" stroke-width="2"/>
+<text x="1040" y="196" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#8FA9B6">carousel</text>
+<circle cx="1040.0" cy="62.0" r="12" fill="#2E4D5D"/>
+<circle cx="1089.0" cy="71.7" r="12" fill="#2E4D5D"/>
+<circle cx="1130.5" cy="99.5" r="21" fill="none" stroke="#E2B076" stroke-width="2.5"/>
+<circle cx="1130.5" cy="99.5" r="13" fill="#E2B076"/>
+<circle cx="1158.3" cy="141.0" r="12" fill="#2E4D5D"/>
+<circle cx="1168.0" cy="190.0" r="12" fill="#2E4D5D"/>
+<circle cx="1158.3" cy="239.0" r="12" fill="#2E4D5D"/>
+<circle cx="1130.5" cy="280.5" r="12" fill="#2E4D5D"/>
+<circle cx="1089.0" cy="308.3" r="12" fill="#2E4D5D"/>
+<circle cx="1040.0" cy="318.0" r="12" fill="#2E4D5D"/>
+<circle cx="991.0" cy="308.3" r="12" fill="#2E4D5D"/>
+<circle cx="949.5" cy="280.5" r="12" fill="#2E4D5D"/>
+<circle cx="921.7" cy="239.0" r="12" fill="#2E4D5D"/>
+<circle cx="912.0" cy="190.0" r="12" fill="#2E4D5D"/>
+<circle cx="921.7" cy="141.0" r="12" fill="#2E4D5D"/>
+<circle cx="949.5" cy="99.5" r="12" fill="#2E4D5D"/>
+<circle cx="991.0" cy="71.7" r="12" fill="#2E4D5D"/>
+<text x="64" y="92" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="1.5" fill="#E2B076">MASTER'S THESIS · POLITECNICO DI TORINO · INDUSTRIAL CASE STUDY</text>
+<text x="64" y="160" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#FFFFFF">Capping-head</text>
+<text x="64" y="214" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#FFFFFF">anomaly detection</text>
+<rect x="64" y="244" width="56" height="5" fill="#E2B076"/>
+<text x="64" y="292" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#C9D7DE">Shared masked autoencoder with bounded common-shift compensation</text>
+<text x="64" y="324" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#8FA9B6">Per-head scoring · frozen three-seed ensemble · local application</text>
+</svg>

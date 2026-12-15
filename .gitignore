@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+*.log
+
+# Local data and generated backend outputs
+*.parquet
+*.duckdb
+backend/data/raw/
+backend/data/normalized/
+backend/data/outputs/
+data/outputs/
+.runtime/
+.env
+*.local.yaml
+configs/settings.local.yaml
+backend/configs/settings.local.yaml
+backend/configs/settings.yaml
+backend/configs/column_mapping.yaml
+
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/playwright-report/
+frontend/playwright-report-product/
+frontend/test-results/
+*.tsbuildinfo
+
+# Local delivery bundles and generated code maps
+deliverables/
+.graphify_*
+graphify-out/
+frontend/graphify-out/
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+
+backend/data/derived/
+
+# Retired thesis datasets and audit exports; retain source documents and code.
+thesis/data/
+TESI_export_review/
+models/final/**/__pycache__/
+
+# Local LaTeX compilation and page-render previews.
+/tmp/pdfs/
+
+# LaTeX scratch files; source figures and the published PDF remain versioned.
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+*.xdv
+/thesis/main.pdf
+/thesis/summary/main.pdf
+*.egg-info/
+
+# Versioned synthetic saved runs in the public snapshot.
+!docs/examples/final-model-run/**/*.parquet
+
+# Local label correspondence (never commit)
+labels.local.json
+*.labels.local.json

@@ -1,0 +1,253 @@
+{
+  "version": "detection_modules_v1",
+  "preserve_frozen_sources": true,
+  "import_relocations": {
+    "app.analytics.general_preprocessing": "app.anomaly_detection.statistics.references",
+    "app.analytics.segmented_windows": "app.anomaly_detection.preprocessing.windows",
+    "app.analytics.production_preprocessing": "app.anomaly_detection.preprocessing.production",
+    "app.analytics.head_signal1_raw_shift_v2": "app.anomaly_detection.shift.simultaneous",
+    "app.analytics.head_signal1_raw_shift": "app.anomaly_detection.shift.common",
+    "app.ml.hierarchical_autoencoder": "app.anomaly_detection.autoencoder.backbone",
+    "app.ml.masked_training": "app.anomaly_detection.autoencoder.masking",
+    "app.ml.pooled_masked_60s": "app.anomaly_detection.autoencoder.ensemble",
+    "app.ml.hierarchical_model_v3": "app.anomaly_detection.statistics.weights"
+  },
+  "implementations": [
+    {
+      "source": "backend/app/analytics/m0_pooled_normalization.py",
+      "source_sha256": "6a55b88755185f79c5bfe8ac4a5dc71fb188f27ae8b004c648ab8e2cc451f6cd",
+      "target": "backend/app/anomaly_detection/data/populations.py",
+      "symbols": [
+        "normalize_status",
+        "classify_head_rows"
+      ]
+    },
+    {
+      "source": "backend/app/analytics/general_preprocessing.py",
+      "source_sha256": "6628b446fd87abb33db1453246ccfe4c13b3aa46149fd3f3800a1380bef3c591",
+      "target": "backend/app/anomaly_detection/data/status.py",
+      "symbols": [
+        "normalize_status"
+      ]
+    },
+    {
+      "source": "backend/app/analytics/segmented_windows.py",
+      "source_sha256": "1fce4efe8974073df21d2e4627fe94e4785e5bd6f364baab443634b6997819ba",
+      "target": "backend/app/anomaly_detection/data/segments.py",
+      "symbols": [
+        "context_runs",
+        "segment_readings"
+      ]
+    },
+    {
+      "source": "backend/app/analytics/cross_machine_similarity.py",
+      "source_sha256": "ae53d7570c480b5250091165cba6bfe7311bb36c221990c25fc2c1c1b75a1548",
+      "target": "backend/app/anomaly_detection/statistics/statistics.py",
+      "symbols": [
+        "balanced_machine_head_sample",
+        "robust_reference",
+        "consecutive_lag_pairs"
+      ]
+    },
+    {
+      "source": "backend/app/analytics/general_preprocessing.py",
+      "source_sha256": "6628b446fd87abb33db1453246ccfe4c13b3aa46149fd3f3800a1380bef3c591",
+      "target": "backend/app/anomaly_detection/statistics/references.py",
+      "symbols": [
+        "RobustReference",
+        "minimum_peer_count",
+        "minimum_readings",
+        "_center_scale",
+        "fit_central_reference",
+        "apply_reference",
+        "eligible_provider"
+      ]
+    },
+    {
+      "source": "backend/app/ml/hierarchical_model_v3.py",
+      "source_sha256": "1abccec659cc508958b021f36630b593e25e9b1214f41c684d130b2f83592c32",
+      "target": "backend/app/anomaly_detection/statistics/weights.py",
+      "symbols": [
+        "hierarchical_weights"
+      ]
+    },
+    {
+      "source": "backend/app/analytics/segmented_windows.py",
+      "source_sha256": "1fce4efe8974073df21d2e4627fe94e4785e5bd6f364baab443634b6997819ba",
+      "target": "backend/app/anomaly_detection/preprocessing/windows.py",
+      "symbols": [
+        "support_requirement",
+        "rolling_windows",
+        "peer_values"
+      ]
+    },
+    {
+      "source": "backend/app/analytics/production_preprocessing.py",
+      "source_sha256": "653ef94e84005ff058a8dec5e5dd56a5d615998ef3f5b092556df2be08815b28",
+      "target": "backend/app/anomaly_detection/preprocessing/production.py",
+      "symbols": [
+        "PreprocessingConfig",
+        "ProductionPreprocessor",
+        "model_population_masks",
+        "evaluation_reading_weights"
+      ]
+    },
+    {
+      "source": "backend/data/derived/representative_period/AD_PLANT_TRAIN_BLOCK_SELECTION_20261008_V1/select_blocks.py",
+      "source_sha256": "03cd3bc9c1ba936fc7f859aca114b5e2a78a01a0625fb949cbe234059da6f46d",
+      "target": "backend/app/anomaly_detection/preprocessing/peer.py",
+      "symbols": [
+        "PeerP1"
+      ]
+    },
+    {
+      "source": "backend/data/derived/heldout_machine/AD_PLANT_SHARED_Q99_STABLE_GROUP_20261007_V1/group_rule.py",
+      "source_sha256": "42cc54f53bcbd96f67c07677767e293b9db5dc8bcc4243eda74cf6e81e409eec",
+      "target": "backend/app/anomaly_detection/preprocessing/masks.py",
+      "symbols": [
+        "apply_mask"
+      ]
+    },
+    {
+      "source": "backend/app/ml/hierarchical_autoencoder.py",
+      "source_sha256": "6b33ba4a8ca972f416da95449d43ef63565235390f2aaca6fe63ec4f7535482c",
+      "target": "backend/app/anomaly_detection/autoencoder/backbone.py",
+      "symbols": [
+        "DenseLayerNormAE",
+        "FittedAutoencoder",
+        "validate_matrix",
+        "fit_autoencoder",
+        "reconstruction_errors"
+      ]
+    },
+    {
+      "source": "backend/app/ml/masked_training.py",
+      "source_sha256": "6698db5be62f283beda1d2a3c9d3449c70ac07c2fd806172dec7e16fe19d32bf",
+      "target": "backend/app/anomaly_detection/autoencoder/masking.py",
+      "symbols": [
+        "MaskedTrainingConfig",
+        "MaskedDenseLayerNormAE",
+        "training_view",
+        "reconstruction_objective",
+        "fit_masked_autoencoder"
+      ]
+    },
+    {
+      "source": "backend/app/ml/pooled_masked_60s.py",
+      "source_sha256": "ce1271646986093e119440c56a4938f759ba34029433fabea903442f19a23ab7",
+      "target": "backend/app/anomaly_detection/autoencoder/ensemble.py",
+      "symbols": [
+        "fingerprint",
+        "check_windows",
+        "matrix",
+        "MaskedEnsemble",
+        "load_masked_checkpoint"
+      ]
+    },
+    {
+      "source": "backend/app/workspace/training_fit.py",
+      "source_sha256": "8c07f2e4e35e24ac2bd28609e07f0a561af984b85d15206f9dbb97808537507a",
+      "target": "backend/app/anomaly_detection/autoencoder/dataset.py",
+      "symbols": [
+        "PreparedTrainingDataset"
+      ],
+      "reference_snapshot": "backend/tests_final/fixtures/training_fit_before_stages.py",
+      "snapshot_sha256": "8c07f2e4e35e24ac2bd28609e07f0a561af984b85d15206f9dbb97808537507a"
+    },
+    {
+      "source": "backend/app/workspace/training_fit.py",
+      "source_sha256": "8c07f2e4e35e24ac2bd28609e07f0a561af984b85d15206f9dbb97808537507a",
+      "target": "backend/app/anomaly_detection/autoencoder/training.py",
+      "symbols": [
+        "MaskedTrainingRunner"
+      ],
+      "reference_snapshot": "backend/tests_final/fixtures/training_fit_before_stages.py",
+      "snapshot_sha256": "8c07f2e4e35e24ac2bd28609e07f0a561af984b85d15206f9dbb97808537507a"
+    },
+    {
+      "source": "backend/app/analytics/segmented_windows.py",
+      "source_sha256": "1fce4efe8974073df21d2e4627fe94e4785e5bd6f364baab443634b6997819ba",
+      "target": "backend/app/anomaly_detection/evaluation/quantiles.py",
+      "symbols": [
+        "weighted_quantile",
+        "equal_head_quantile"
+      ]
+    },
+    {
+      "source": "backend/app/analytics/week_calibration.py",
+      "source_sha256": "abb84abb35936ed50855211b4b3796fbbf69903c60366885db84fa9f2fdd24a0",
+      "target": "backend/app/anomaly_detection/evaluation/calibration.py",
+      "symbols": [
+        "DayCalibration"
+      ]
+    },
+    {
+      "source": "backend/app/ml/head_signal1_ablation.py",
+      "source_sha256": "0fd785b3f4a2b72a4ecd12ffd3863a635f5cd0c0a5a667805345b2b2b5426f26",
+      "target": "backend/app/anomaly_detection/evaluation/comparison.py",
+      "symbols": [
+        "matched_alert_comparison",
+        "raw_reference_summary"
+      ]
+    },
+    {
+      "source": "backend/app/analytics/machine_status_metrics.py",
+      "source_sha256": "20923a0ad4d3b722b11539f2768e8edc8d82c4b476c817b7f0d80595322bcf8e",
+      "target": "backend/app/anomaly_detection/evaluation/status_metrics.py",
+      "symbols": [
+        "safe_ratio",
+        "metrics_from_counts",
+        "summarize",
+        "reading_endpoints",
+        "daily_status_counts",
+        "bucket_counts"
+      ]
+    },
+    {
+      "source": "backend/app/analytics/head_signal1_raw_shift.py",
+      "source_sha256": "7f37927114506dea5e460a37f37c954b57262027df1efa5d770dd82815a68f71",
+      "target": "backend/app/anomaly_detection/shift/common.py",
+      "symbols": [
+        "RawShiftConfig",
+        "apply_raw_shift"
+      ]
+    },
+    {
+      "source": "backend/app/analytics/head_signal1_raw_shift_v2.py",
+      "source_sha256": "9d042f1386dc02020605c02524dd9754b41187436f60810efbe7b483f6bd3c80",
+      "target": "backend/app/anomaly_detection/shift/simultaneous.py",
+      "symbols": [
+        "apply_raw_shift"
+      ]
+    },
+    {
+      "source": "backend/app/analytics/head_signal1_history_guard.py",
+      "source_sha256": "f18a238c7e522f88961f321141706d67615fb4efb0168ba15b30ab0a53410ee2",
+      "target": "backend/app/anomaly_detection/shift/history.py",
+      "symbols": [
+        "fit_history",
+        "remove_common",
+        "transform_history"
+      ]
+    },
+    {
+      "source": "backend/app/ml/head_signal1_ablation.py",
+      "source_sha256": "0fd785b3f4a2b72a4ecd12ffd3863a635f5cd0c0a5a667805345b2b2b5426f26",
+      "target": "backend/app/anomaly_detection/shift/channel.py",
+      "symbols": [
+        "replace_sig1_channel"
+      ]
+    }
+  ],
+  "shared_symbols": [
+    {
+      "source": "backend/app/ml/pooled_masked_60s.py",
+      "source_sha256": "ce1271646986093e119440c56a4938f759ba34029433fabea903442f19a23ab7",
+      "original_symbol": "file_hash",
+      "target": "backend/app/anomaly_detection/autoencoder/ensemble.py",
+      "exposed_symbol": "file_hash",
+      "shared_function": "app.workspace.inference_store.digest",
+      "reason": "Una sola implementazione SHA-256 in streaming; verificata contro la versione congelata su file sintetici."
+    }
+  ]
+}

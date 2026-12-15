@@ -1,0 +1,20 @@
+{
+  "name": "capping-head-anomaly-detection",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node scripts/start-workspace.mjs",
+    "start:check": "node scripts/start-workspace.mjs --check",
+    "model:config:init": "node scripts/pipeline.mjs config-init",
+    "model:config:check": "node scripts/pipeline.mjs config-check",
+    "model:infer:plan": "node scripts/pipeline.mjs infer-plan",
+    "model:infer": "node scripts/pipeline.mjs infer",
+    "gateway:test": "node --test scripts/tests/*.test.mjs"
+  },
+  "description": "Rilevamento di anomalie sulle singole testine delle tappatrici: autoencoder condiviso con compensazione comune limitata.",
+  "license": "MIT"
+}

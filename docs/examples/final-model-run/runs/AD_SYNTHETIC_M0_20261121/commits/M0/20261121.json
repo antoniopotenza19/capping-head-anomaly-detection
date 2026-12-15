@@ -1,0 +1,17 @@
+{
+  "machine": "M0",
+  "day": "20261121",
+  "rows": 2400,
+  "scoreable": 1955,
+  "alerts": 1889,
+  "outputs": [
+    {
+      "path": "work/M0/20261121_example/scores.parquet",
+      "sha256": "84c6764e4b86797b91ac768650b97f5cca55be772195bf8993d4689145ad9977"
+    },
+    {
+      "path": "work/M0/20261121_example/unscoreable.parquet",
+      "sha256": "ea2a7da372cfa2f1a80b7657b4ac20ba46bf7f7385c79be96ceb887b9fe4b790"
+    }
+  ]
+}

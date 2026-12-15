@@ -1,0 +1,29 @@
+{
+  "status": "COMPLETE_INFERENCE_DIAGNOSTIC",
+  "training": false,
+  "recalibration": false,
+  "profile": "AD_PLANT_HISTORY_SIG1_GUARD_20261016_V1:G",
+  "mode": "production",
+  "outputs": [
+    {
+      "path": "PLAN.json",
+      "sha256": "1bc0977bf1745ace3bce115e64af7d9d8a3d2d90788af217cf8f81796551af14"
+    },
+    {
+      "path": "commits/M0/20261122.json",
+      "sha256": "371a30d998850e830570ce59670c13d2bda689efb3d99469960ba867f2de3382"
+    },
+    {
+      "path": "summary.csv",
+      "sha256": "069d5080cbb382c2b3b532231ac912bd1d49c32a91020d5da7efb6ff35426906"
+    },
+    {
+      "path": "work/M0/20261122_example/scores.parquet",
+      "sha256": "8f28c1c232ebc7761dae77d2b67551aba5c7fed7849db1d5a835ced1bda4eb95"
+    },
+    {
+      "path": "work/M0/20261122_example/unscoreable.parquet",
+      "sha256": "e2ab652fb323437d8c2bc9aa8a4b59789745006886d8c92dde37ee133c27483d"
+    }
+  ]
+}

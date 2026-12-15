@@ -1,0 +1,849 @@
+{
+  "machine": "M1",
+  "day": "20260927",
+  "testing": true,
+  "states_after": {
+    "H01": false,
+    "H02": false,
+    "H03": false,
+    "H04": false,
+    "H05": false,
+    "H06": false,
+    "H07": false,
+    "H08": false,
+    "H09": false,
+    "H10": false
+  },
+  "status": [
+    {
+      "machine": "M1",
+      "day": "20260927",
+      "head": "H01",
+      "readings": 12303,
+      "nonok": 84,
+      "standby": 84,
+      "nonok_without_standby": 0,
+      "flag1_readings": 552,
+      "flag1_nonok": 84,
+      "flag1_standby": 84,
+      "flag1_nonok_without_standby": 0,
+      "excluded_before": false,
+      "excluded_after": false
+    },
+    {
+      "machine": "M1",
+      "day": "20260927",
+      "head": "H02",
+      "readings": 12303,
+      "nonok": 143,
+      "standby": 143,
+      "nonok_without_standby": 0,
+      "flag1_readings": 540,
+      "flag1_nonok": 143,
+      "flag1_standby": 143,
+      "flag1_nonok_without_standby": 0,
+      "excluded_before": false,
+      "excluded_after": false
+    },
+    {
+      "machine": "M1",
+      "day": "20260927",
+      "head": "H03",
+      "readings": 12290,
+      "nonok": 66,
+      "standby": 66,
+      "nonok_without_standby": 0,
+      "flag1_readings": 520,
+      "flag1_nonok": 66,
+      "flag1_standby": 66,
+      "flag1_nonok_without_standby": 0,
+      "excluded_before": false,
+      "excluded_after": false
+    },
+    {
+      "machine": "M1",
+      "day": "20260927",
+      "head": "H04",
+      "readings": 12298,
+      "nonok": 106,
+      "standby": 106,
+      "nonok_without_standby": 0,
+      "flag1_readings": 510,
+      "flag1_nonok": 106,
+      "flag1_standby": 106,
+      "flag1_nonok_without_standby": 0,
+      "excluded_before": false,
+      "excluded_after": false
+    },
+    {
+      "machine": "M1",
+      "day": "20260927",
+      "head": "H05",
+      "readings": 12299,
+      "nonok": 104,
+      "standby": 104,
+      "nonok_without_standby": 0,
+      "flag1_readings": 524,
+      "flag1_nonok": 104,
+      "flag1_standby": 104,
+      "flag1_nonok_without_standby": 0,
+      "excluded_before": false,
+      "excluded_after": false
+    },
+    {
+      "machine": "M1",
+      "day": "20260927",
+      "head": "H06",
+      "readings": 12304,
+      "nonok": 100,
+      "standby": 100,
+      "nonok_without_standby": 0,
+      "flag1_readings": 532,
+      "flag1_nonok": 100,
+      "flag1_standby": 100,
+      "flag1_nonok_without_standby": 0,
+      "excluded_before": false,
+      "excluded_after": false
+    },
+    {
+      "machine": "M1",
+      "day": "20260927",
+      "head": "H07",
+      "readings": 12304,
+      "nonok": 154,
+      "standby": 154,
+      "nonok_without_standby": 0,
+      "flag1_readings": 544,
+      "flag1_nonok": 154,
+      "flag1_standby": 154,
+      "flag1_nonok_without_standby": 0,
+      "excluded_before": false,
+      "excluded_after": false
+    },
+    {
+      "machine": "M1",
+      "day": "20260927",
+      "head": "H08",
+      "readings": 12301,
+      "nonok": 114,
+      "standby": 114,
+      "nonok_without_standby": 0,
+      "flag1_readings": 563,
+      "flag1_nonok": 114,
+      "flag1_standby": 114,
+      "flag1_nonok_without_standby": 0,
+      "excluded_before": false,
+      "excluded_after": false
+    },
+    {
+      "machine": "M1",
+      "day": "20260927",
+      "head": "H09",
+      "readings": 12300,
+      "nonok": 112,
+      "standby": 112,
+      "nonok_without_standby": 0,
+      "flag1_readings": 569,
+      "flag1_nonok": 112,
+      "flag1_standby": 112,
+      "flag1_nonok_without_standby": 0,
+      "excluded_before": false,
+      "excluded_after": false
+    },
+    {
+      "machine": "M1",
+      "day": "20260927",
+      "head": "H10",
+      "readings": 12302,
+      "nonok": 100,
+      "standby": 100,
+      "nonok_without_standby": 0,
+      "flag1_readings": 564,
+      "flag1_nonok": 100,
+      "flag1_standby": 100,
+      "flag1_nonok_without_standby": 0,
+      "excluded_before": false,
+      "excluded_after": false
+    }
+  ],
+  "extraction": {
+    "day": "20260927",
+    "audit": [
+      {
+        "day": "20260927",
+        "head": "H01",
+        "raw_rows": 25364,
+        "flag0_raw": 11908,
+        "flag1_raw": 580,
+        "invalid_time": 851,
+        "schema": "OK",
+        "reason_ELIGIBLE": 12303,
+        "reason_NON_PRODUCTION": 12103,
+        "reason_ALL_HEADS_STANDBY": 107,
+        "status_note": "OK"
+      },
+      {
+        "day": "20260927",
+        "head": "H02",
+        "raw_rows": 25363,
+        "flag0_raw": 11922,
+        "flag1_raw": 565,
+        "invalid_time": 849,
+        "schema": "OK",
+        "reason_ELIGIBLE": 12303,
+        "reason_NON_PRODUCTION": 12105,
+        "reason_ALL_HEADS_STANDBY": 106,
+        "status_note": "OK"
+      },
+      {
+        "day": "20260927",
+        "head": "H03",
+        "raw_rows": 25365,
+        "flag0_raw": 11942,
+        "flag1_raw": 540,
+        "invalid_time": 851,
+        "schema": "OK",
+        "reason_ELIGIBLE": 12290,
+        "reason_NON_PRODUCTION": 12109,
+        "reason_ALL_HEADS_STANDBY": 115,
+        "status_note": "OK"
+      },
+      {
+        "day": "20260927",
+        "head": "H04",
+        "raw_rows": 25369,
+        "flag0_raw": 11961,
+        "flag1_raw": 524,
+        "invalid_time": 852,
+        "schema": "OK",
+        "reason_ELIGIBLE": 12298,
+        "reason_NON_PRODUCTION": 12109,
+        "reason_ALL_HEADS_STANDBY": 110,
+        "status_note": "OK"
+      },
+      {
+        "day": "20260927",
+        "head": "H05",
+        "raw_rows": 25363,
+        "flag0_raw": 11946,
+        "flag1_raw": 540,
+        "invalid_time": 850,
+        "schema": "OK",
+        "reason_ELIGIBLE": 12299,
+        "reason_NON_PRODUCTION": 12104,
+        "reason_ALL_HEADS_STANDBY": 110,
+        "status_note": "OK"
+      },
+      {
+        "day": "20260927",
+        "head": "H06",
+        "raw_rows": 25368,
+        "flag0_raw": 11940,
+        "flag1_raw": 549,
+        "invalid_time": 846,
+        "schema": "OK",
+        "reason_ELIGIBLE": 12304,
+        "reason_NON_PRODUCTION": 12110,
+        "reason_ALL_HEADS_STANDBY": 108,
+        "status_note": "OK"
+      },
+      {
+        "day": "20260927",
+        "head": "H07",
+        "raw_rows": 25365,
+        "flag0_raw": 11926,
+        "flag1_raw": 565,
+        "invalid_time": 847,
+        "schema": "OK",
+        "reason_ELIGIBLE": 12304,
+        "reason_NON_PRODUCTION": 12104,
+        "reason_ALL_HEADS_STANDBY": 110,
+        "status_note": "OK"
+      },
+      {
+        "day": "20260927",
+        "head": "H08",
+        "raw_rows": 25364,
+        "flag0_raw": 11899,
+        "flag1_raw": 591,
+        "invalid_time": 848,
+        "schema": "OK",
+        "reason_ELIGIBLE": 12301,
+        "reason_NON_PRODUCTION": 12103,
+        "reason_ALL_HEADS_STANDBY": 112,
+        "status_note": "OK"
+      },
+      {
+        "day": "20260927",
+        "head": "H09",
+        "raw_rows": 25367,
+        "flag0_raw": 11886,
+        "flag1_raw": 600,
+        "invalid_time": 851,
+        "schema": "OK",
+        "reason_ELIGIBLE": 12300,
+        "reason_NON_PRODUCTION": 12107,
+        "reason_ALL_HEADS_STANDBY": 109,
+        "status_note": "OK"
+      },
+      {
+        "day": "20260927",
+        "head": "H10",
+        "raw_rows": 25368,
+        "flag0_raw": 11895,
+        "flag1_raw": 595,
+        "invalid_time": 851,
+        "schema": "OK",
+        "reason_ELIGIBLE": 12302,
+        "reason_NON_PRODUCTION": 12104,
+        "reason_ALL_HEADS_STANDBY": 111,
+        "status_note": "OK"
+      }
+    ],
+    "histograms": {
+      "H01": [
+        [
+          1.0,
+          658
+        ],
+        [
+          2.0,
+          10560
+        ],
+        [
+          3.0,
+          74
+        ],
+        [
+          4.0,
+          387
+        ],
+        [
+          5.0,
+          5
+        ],
+        [
+          6.0,
+          21
+        ],
+        [
+          8.0,
+          3
+        ],
+        [
+          9.0,
+          1
+        ],
+        [
+          11.0,
+          2
+        ],
+        [
+          12.0,
+          4
+        ],
+        [
+          14.0,
+          3
+        ],
+        [
+          15.0,
+          1
+        ],
+        [
+          17.0,
+          1
+        ]
+      ],
+      "H02": [
+        [
+          1.0,
+          659
+        ],
+        [
+          2.0,
+          10577
+        ],
+        [
+          3.0,
+          73
+        ],
+        [
+          4.0,
+          381
+        ],
+        [
+          5.0,
+          7
+        ],
+        [
+          6.0,
+          20
+        ],
+        [
+          7.0,
+          2
+        ],
+        [
+          8.0,
+          2
+        ],
+        [
+          12.0,
+          6
+        ],
+        [
+          13.0,
+          2
+        ],
+        [
+          14.0,
+          3
+        ]
+      ],
+      "H03": [
+        [
+          1.0,
+          647
+        ],
+        [
+          2.0,
+          10604
+        ],
+        [
+          3.0,
+          67
+        ],
+        [
+          4.0,
+          383
+        ],
+        [
+          5.0,
+          6
+        ],
+        [
+          6.0,
+          20
+        ],
+        [
+          7.0,
+          1
+        ],
+        [
+          8.0,
+          1
+        ],
+        [
+          11.0,
+          2
+        ],
+        [
+          12.0,
+          3
+        ],
+        [
+          13.0,
+          2
+        ],
+        [
+          14.0,
+          1
+        ],
+        [
+          15.0,
+          2
+        ]
+      ],
+      "H04": [
+        [
+          1.0,
+          653
+        ],
+        [
+          2.0,
+          10620
+        ],
+        [
+          3.0,
+          73
+        ],
+        [
+          4.0,
+          374
+        ],
+        [
+          5.0,
+          6
+        ],
+        [
+          6.0,
+          22
+        ],
+        [
+          12.0,
+          4
+        ],
+        [
+          13.0,
+          3
+        ],
+        [
+          14.0,
+          1
+        ],
+        [
+          15.0,
+          1
+        ]
+      ],
+      "H05": [
+        [
+          1.0,
+          645
+        ],
+        [
+          2.0,
+          10606
+        ],
+        [
+          3.0,
+          77
+        ],
+        [
+          4.0,
+          375
+        ],
+        [
+          5.0,
+          6
+        ],
+        [
+          6.0,
+          23
+        ],
+        [
+          8.0,
+          2
+        ],
+        [
+          9.0,
+          3
+        ],
+        [
+          12.0,
+          4
+        ],
+        [
+          13.0,
+          1
+        ],
+        [
+          14.0,
+          2
+        ]
+      ],
+      "H06": [
+        [
+          1.0,
+          652
+        ],
+        [
+          2.0,
+          10593
+        ],
+        [
+          3.0,
+          75
+        ],
+        [
+          4.0,
+          379
+        ],
+        [
+          5.0,
+          9
+        ],
+        [
+          6.0,
+          21
+        ],
+        [
+          7.0,
+          1
+        ],
+        [
+          8.0,
+          2
+        ],
+        [
+          11.0,
+          1
+        ],
+        [
+          12.0,
+          3
+        ],
+        [
+          13.0,
+          1
+        ],
+        [
+          14.0,
+          3
+        ],
+        [
+          15.0,
+          1
+        ]
+      ],
+      "H07": [
+        [
+          1.0,
+          658
+        ],
+        [
+          2.0,
+          10568
+        ],
+        [
+          3.0,
+          71
+        ],
+        [
+          4.0,
+          392
+        ],
+        [
+          5.0,
+          5
+        ],
+        [
+          6.0,
+          22
+        ],
+        [
+          8.0,
+          3
+        ],
+        [
+          9.0,
+          1
+        ],
+        [
+          11.0,
+          1
+        ],
+        [
+          12.0,
+          4
+        ],
+        [
+          13.0,
+          1
+        ],
+        [
+          14.0,
+          2
+        ],
+        [
+          19.0,
+          1
+        ]
+      ],
+      "H08": [
+        [
+          1.0,
+          649
+        ],
+        [
+          2.0,
+          10548
+        ],
+        [
+          3.0,
+          65
+        ],
+        [
+          4.0,
+          400
+        ],
+        [
+          5.0,
+          7
+        ],
+        [
+          6.0,
+          22
+        ],
+        [
+          7.0,
+          2
+        ],
+        [
+          8.0,
+          4
+        ],
+        [
+          11.0,
+          4
+        ],
+        [
+          12.0,
+          2
+        ],
+        [
+          14.0,
+          2
+        ],
+        [
+          15.0,
+          1
+        ],
+        [
+          25.0,
+          1
+        ]
+      ],
+      "H09": [
+        [
+          1.0,
+          658
+        ],
+        [
+          2.0,
+          10526
+        ],
+        [
+          3.0,
+          68
+        ],
+        [
+          4.0,
+          403
+        ],
+        [
+          5.0,
+          5
+        ],
+        [
+          6.0,
+          24
+        ],
+        [
+          7.0,
+          2
+        ],
+        [
+          8.0,
+          3
+        ],
+        [
+          11.0,
+          3
+        ],
+        [
+          12.0,
+          5
+        ],
+        [
+          13.0,
+          1
+        ],
+        [
+          14.0,
+          1
+        ],
+        [
+          28.0,
+          1
+        ]
+      ],
+      "H10": [
+        [
+          1.0,
+          658
+        ],
+        [
+          2.0,
+          10535
+        ],
+        [
+          3.0,
+          72
+        ],
+        [
+          4.0,
+          403
+        ],
+        [
+          5.0,
+          4
+        ],
+        [
+          6.0,
+          19
+        ],
+        [
+          7.0,
+          2
+        ],
+        [
+          8.0,
+          4
+        ],
+        [
+          11.0,
+          2
+        ],
+        [
+          12.0,
+          4
+        ],
+        [
+          14.0,
+          3
+        ]
+      ]
+    },
+    "gap_by_head": {
+      "H01": 30,
+      "H02": 30,
+      "H03": 30,
+      "H04": 30,
+      "H05": 30,
+      "H06": 30,
+      "H07": 30,
+      "H08": 30,
+      "H09": 30,
+      "H10": 30
+    },
+    "window_hash": "47b8e4e9f92886513861b1586514b08f135ec9f61175ec973ac8c4a239e02ee6"
+  },
+  "outputs": {
+    "B": {
+      "path": "D:\\TESI_Dati\\TESI\\backend\\data\\derived\\heldout_machine\\AD_PLANT_RETRAIN_V2_BLOCKS_20261008_V1\\scores\\M1\\B\\20260927.parquet",
+      "sha256": "9467c0e497045d2da6309a1d9b71a0f478d37719deed4d4ffed080c171ff45d5",
+      "rows": 23910,
+      "scoreable": 14630
+    },
+    "D": {
+      "path": "D:\\TESI_Dati\\TESI\\backend\\data\\derived\\heldout_machine\\AD_PLANT_RETRAIN_V2_BLOCKS_20261008_V1\\scores\\M1\\D\\20260927.parquet",
+      "sha256": "4e1f82f02a5eb511a284ef60957f1bf35c1542710b736937888b1d86eb50f26a",
+      "rows": 23910,
+      "scoreable": 14630
+    },
+    "A": {
+      "path": "D:\\TESI_Dati\\TESI\\backend\\data\\derived\\heldout_machine\\AD_PLANT_RETRAIN_V2_BLOCKS_20261008_V1\\scores\\M1\\A\\20260927.parquet",
+      "sha256": "9c8827e611335be43f26f031c4bd7fd988435e90377d2f2dd4e6cf1844e403b3",
+      "rows": 23910,
+      "scoreable": 20791
+    },
+    "C": {
+      "path": "D:\\TESI_Dati\\TESI\\backend\\data\\derived\\heldout_machine\\AD_PLANT_RETRAIN_V2_BLOCKS_20261008_V1\\scores\\M1\\C\\20260927.parquet",
+      "sha256": "49c0f28e937f638e846d28bacbeee8e424361c66f4cab5fa2cc2ad5d65164838",
+      "rows": 23910,
+      "scoreable": 20791
+    }
+  }
+}

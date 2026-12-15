@@ -1,0 +1,1275 @@
+{
+  "version": "production_peer_fit_only_v1",
+  "config": {
+    "machine": "M5",
+    "heads": [
+      "H01",
+      "H02",
+      "H03",
+      "H04",
+      "H05",
+      "H06",
+      "H07",
+      "H08",
+      "H09",
+      "H10",
+      "H11",
+      "H12",
+      "H13",
+      "H14",
+      "H15",
+      "H16",
+      "H17",
+      "H18",
+      "H19",
+      "H20",
+      "H21",
+      "H22",
+      "H23",
+      "H24",
+      "H25",
+      "H26",
+      "H27",
+      "H28",
+      "H29",
+      "H30",
+      "H31",
+      "H32",
+      "H33",
+      "H34",
+      "H35",
+      "H36"
+    ],
+    "features": [
+      "Signal1",
+      "Signal2",
+      "Signal3",
+      "Signal4"
+    ],
+    "window_seconds": 60,
+    "minimum_provider_windows": 50,
+    "minimum_reference_windows": 20,
+    "central_cutoff": 3.5,
+    "epsilon": 1e-09
+  },
+  "providers": {
+    "Signal1": [
+      "H01",
+      "H03",
+      "H04",
+      "H05",
+      "H06",
+      "H07",
+      "H08",
+      "H09",
+      "H10",
+      "H11",
+      "H12",
+      "H13",
+      "H14",
+      "H15",
+      "H16",
+      "H17",
+      "H18",
+      "H19",
+      "H20",
+      "H21",
+      "H23",
+      "H24",
+      "H25",
+      "H26",
+      "H27",
+      "H28",
+      "H29",
+      "H30",
+      "H31",
+      "H32",
+      "H33",
+      "H34",
+      "H35",
+      "H36"
+    ],
+    "Signal2": [
+      "H01",
+      "H03",
+      "H04",
+      "H05",
+      "H06",
+      "H07",
+      "H08",
+      "H09",
+      "H10",
+      "H11",
+      "H12",
+      "H13",
+      "H14",
+      "H15",
+      "H16",
+      "H17",
+      "H18",
+      "H19",
+      "H20",
+      "H21",
+      "H23",
+      "H24",
+      "H25",
+      "H26",
+      "H27",
+      "H28",
+      "H29",
+      "H30",
+      "H31",
+      "H32",
+      "H33",
+      "H34",
+      "H35",
+      "H36"
+    ],
+    "Signal3": [
+      "H01",
+      "H03",
+      "H04",
+      "H05",
+      "H06",
+      "H07",
+      "H08",
+      "H09",
+      "H10",
+      "H11",
+      "H12",
+      "H13",
+      "H14",
+      "H15",
+      "H16",
+      "H17",
+      "H18",
+      "H19",
+      "H20",
+      "H21",
+      "H23",
+      "H24",
+      "H25",
+      "H26",
+      "H27",
+      "H28",
+      "H29",
+      "H30",
+      "H31",
+      "H32",
+      "H33",
+      "H34",
+      "H35",
+      "H36"
+    ],
+    "Signal4": [
+      "H01",
+      "H03",
+      "H04",
+      "H05",
+      "H06",
+      "H07",
+      "H08",
+      "H09",
+      "H10",
+      "H11",
+      "H12",
+      "H13",
+      "H14",
+      "H15",
+      "H16",
+      "H17",
+      "H18",
+      "H19",
+      "H20",
+      "H21",
+      "H23",
+      "H24",
+      "H25",
+      "H26",
+      "H27",
+      "H28",
+      "H29",
+      "H30",
+      "H31",
+      "H32",
+      "H33",
+      "H34",
+      "H35",
+      "H36"
+    ]
+  },
+  "references": {
+    "H01": {
+      "Signal1": {
+        "center": -0.056999999999999995,
+        "scale": 0.020015100000000098,
+        "count": 2741,
+        "retained": 2737,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 0.25,
+        "scale": 4.07715,
+        "count": 2741,
+        "retained": 2741,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": -0.25,
+        "scale": 4.07715,
+        "count": 2741,
+        "retained": 2741,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": -0.5,
+        "scale": 11.8608,
+        "count": 2741,
+        "retained": 2741,
+        "estimator": "MAD"
+      }
+    },
+    "H02": {
+      "Signal1": null,
+      "Signal2": null,
+      "Signal3": null,
+      "Signal4": null
+    },
+    "H03": {
+      "Signal1": {
+        "center": -0.09199999999999997,
+        "scale": 0.022238999999999936,
+        "count": 2708,
+        "retained": 2699,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 0.0,
+        "scale": 4.4478,
+        "count": 2708,
+        "retained": 2708,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": -0.5,
+        "scale": 4.4478,
+        "count": 2708,
+        "retained": 2708,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": -1.5,
+        "scale": 12.6021,
+        "count": 2708,
+        "retained": 2708,
+        "estimator": "MAD"
+      }
+    },
+    "H04": {
+      "Signal1": {
+        "center": -0.039500000000000035,
+        "scale": 0.02298030000000002,
+        "count": 2709,
+        "retained": 2704,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 0.0,
+        "scale": 4.4478,
+        "count": 2709,
+        "retained": 2709,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 0.0,
+        "scale": 4.07715,
+        "count": 2709,
+        "retained": 2709,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 0.0,
+        "scale": 12.6021,
+        "count": 2709,
+        "retained": 2709,
+        "estimator": "MAD"
+      }
+    },
+    "H05": {
+      "Signal1": {
+        "center": -0.02150000000000002,
+        "scale": 0.02557485000000002,
+        "count": 2742,
+        "retained": 2740,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 1.25,
+        "scale": 4.07715,
+        "count": 2742,
+        "retained": 2741,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 1.75,
+        "scale": 4.07715,
+        "count": 2742,
+        "retained": 2742,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 4.5,
+        "scale": 11.8608,
+        "count": 2742,
+        "retained": 2741,
+        "estimator": "MAD"
+      }
+    },
+    "H06": {
+      "Signal1": {
+        "center": -0.10599999999999998,
+        "scale": 0.02001510000000002,
+        "count": 2726,
+        "retained": 2717,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 0.25,
+        "scale": 4.07715,
+        "count": 2726,
+        "retained": 2726,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": -0.25,
+        "scale": 4.07715,
+        "count": 2726,
+        "retained": 2726,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 0.0,
+        "scale": 12.416775,
+        "count": 2726,
+        "retained": 2726,
+        "estimator": "MAD"
+      }
+    },
+    "H07": {
+      "Signal1": {
+        "center": -0.11099999999999999,
+        "scale": 0.021497699999999936,
+        "count": 2707,
+        "retained": 2705,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": -0.75,
+        "scale": 4.07715,
+        "count": 2707,
+        "retained": 2707,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": -2.5,
+        "scale": 3.7064999999999997,
+        "count": 2707,
+        "retained": 2705,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": -5.625,
+        "scale": 12.046125,
+        "count": 2707,
+        "retained": 2706,
+        "estimator": "MAD"
+      }
+    },
+    "H08": {
+      "Signal1": {
+        "center": 0.08300000000000002,
+        "scale": 0.014084700000000012,
+        "count": 2735,
+        "retained": 2720,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 0.0,
+        "scale": 4.07715,
+        "count": 2735,
+        "retained": 2735,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 1.0,
+        "scale": 4.07715,
+        "count": 2735,
+        "retained": 2735,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 2.0,
+        "scale": 12.231449999999999,
+        "count": 2735,
+        "retained": 2735,
+        "estimator": "MAD"
+      }
+    },
+    "H09": {
+      "Signal1": {
+        "center": 0.19,
+        "scale": 0.014640675000000013,
+        "count": 2402,
+        "retained": 2398,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 1.0,
+        "scale": 3.7064999999999997,
+        "count": 2402,
+        "retained": 2402,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 2.25,
+        "scale": 4.07715,
+        "count": 2402,
+        "retained": 2402,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 5.0,
+        "scale": 11.8608,
+        "count": 2402,
+        "retained": 2402,
+        "estimator": "MAD"
+      }
+    },
+    "H10": {
+      "Signal1": {
+        "center": -0.118,
+        "scale": 0.028540049999999983,
+        "count": 2715,
+        "retained": 2709,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 0.5,
+        "scale": 4.07715,
+        "count": 2715,
+        "retained": 2714,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": -0.5,
+        "scale": 4.07715,
+        "count": 2715,
+        "retained": 2714,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 0.0,
+        "scale": 12.6021,
+        "count": 2715,
+        "retained": 2715,
+        "estimator": "MAD"
+      }
+    },
+    "H11": {
+      "Signal1": {
+        "center": 0.03500000000000003,
+        "scale": 0.01630859999999993,
+        "count": 2726,
+        "retained": 2701,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": -0.5,
+        "scale": 4.07715,
+        "count": 2726,
+        "retained": 2726,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 0.5,
+        "scale": 4.07715,
+        "count": 2726,
+        "retained": 2726,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 0.75,
+        "scale": 12.231449999999999,
+        "count": 2726,
+        "retained": 2726,
+        "estimator": "MAD"
+      }
+    },
+    "H12": {
+      "Signal1": {
+        "center": -0.21050000000000002,
+        "scale": 0.028169400000000105,
+        "count": 2728,
+        "retained": 2710,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": -1.0,
+        "scale": 4.4478,
+        "count": 2728,
+        "retained": 2728,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": -2.75,
+        "scale": 4.07715,
+        "count": 2728,
+        "retained": 2728,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": -6.0,
+        "scale": 11.8608,
+        "count": 2728,
+        "retained": 2728,
+        "estimator": "MAD"
+      }
+    },
+    "H13": {
+      "Signal1": {
+        "center": -0.24299999999999994,
+        "scale": 0.017791200000000056,
+        "count": 2692,
+        "retained": 2666,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": -0.5,
+        "scale": 4.4478,
+        "count": 2692,
+        "retained": 2692,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": -2.5,
+        "scale": 4.4478,
+        "count": 2692,
+        "retained": 2692,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": -4.5,
+        "scale": 12.6021,
+        "count": 2692,
+        "retained": 2692,
+        "estimator": "MAD"
+      }
+    },
+    "H14": {
+      "Signal1": {
+        "center": 0.12074999999999997,
+        "scale": 0.015196650000000055,
+        "count": 2693,
+        "retained": 2685,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 0.5,
+        "scale": 4.07715,
+        "count": 2693,
+        "retained": 2693,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 1.5,
+        "scale": 4.07715,
+        "count": 2693,
+        "retained": 2692,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 3.25,
+        "scale": 12.6021,
+        "count": 2693,
+        "retained": 2692,
+        "estimator": "MAD"
+      }
+    },
+    "H15": {
+      "Signal1": {
+        "center": 0.11599999999999999,
+        "scale": 0.018532500000000014,
+        "count": 2701,
+        "retained": 2697,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 2.0,
+        "scale": 4.4478,
+        "count": 2701,
+        "retained": 2701,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 2.75,
+        "scale": 4.07715,
+        "count": 2701,
+        "retained": 2700,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 7.25,
+        "scale": 12.6021,
+        "count": 2701,
+        "retained": 2701,
+        "estimator": "MAD"
+      }
+    },
+    "H16": {
+      "Signal1": {
+        "center": 0.09475,
+        "scale": 0.014455349999999971,
+        "count": 2675,
+        "retained": 2665,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 0.0,
+        "scale": 4.4478,
+        "count": 2675,
+        "retained": 2675,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 1.0,
+        "scale": 4.07715,
+        "count": 2675,
+        "retained": 2675,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 1.5,
+        "scale": 12.6021,
+        "count": 2675,
+        "retained": 2675,
+        "estimator": "MAD"
+      }
+    },
+    "H17": {
+      "Signal1": {
+        "center": -0.04299999999999998,
+        "scale": 0.02186835000000006,
+        "count": 2686,
+        "retained": 2685,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 1.25,
+        "scale": 4.07715,
+        "count": 2686,
+        "retained": 2686,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 1.0,
+        "scale": 4.07715,
+        "count": 2686,
+        "retained": 2686,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 3.5,
+        "scale": 12.6021,
+        "count": 2686,
+        "retained": 2686,
+        "estimator": "MAD"
+      }
+    },
+    "H18": {
+      "Signal1": {
+        "center": 0.09600000000000003,
+        "scale": 0.016308600000000013,
+        "count": 2703,
+        "retained": 2699,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": -1.0,
+        "scale": 4.4478,
+        "count": 2703,
+        "retained": 2703,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": -0.5,
+        "scale": 4.07715,
+        "count": 2703,
+        "retained": 2703,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": -1.75,
+        "scale": 12.231449999999999,
+        "count": 2703,
+        "retained": 2702,
+        "estimator": "MAD"
+      }
+    },
+    "H19": {
+      "Signal1": {
+        "center": 0.09000000000000002,
+        "scale": 0.014084700000000012,
+        "count": 2718,
+        "retained": 2708,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": -1.5,
+        "scale": 4.4478,
+        "count": 2718,
+        "retained": 2718,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": -0.5,
+        "scale": 4.4478,
+        "count": 2718,
+        "retained": 2718,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": -2.5,
+        "scale": 12.6021,
+        "count": 2718,
+        "retained": 2718,
+        "estimator": "MAD"
+      }
+    },
+    "H20": {
+      "Signal1": {
+        "center": 0.122,
+        "scale": 0.016308600000000013,
+        "count": 2722,
+        "retained": 2721,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": -1.25,
+        "scale": 4.07715,
+        "count": 2722,
+        "retained": 2722,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": -1.25,
+        "scale": 4.07715,
+        "count": 2722,
+        "retained": 2722,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": -3.5,
+        "scale": 12.6021,
+        "count": 2722,
+        "retained": 2722,
+        "estimator": "MAD"
+      }
+    },
+    "H21": {
+      "Signal1": {
+        "center": -0.2835,
+        "scale": 0.025204199999999857,
+        "count": 2711,
+        "retained": 2708,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": -0.5,
+        "scale": 4.4478,
+        "count": 2711,
+        "retained": 2711,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": -2.5,
+        "scale": 4.4478,
+        "count": 2711,
+        "retained": 2711,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": -5.5,
+        "scale": 12.6021,
+        "count": 2711,
+        "retained": 2711,
+        "estimator": "MAD"
+      }
+    },
+    "H22": {
+      "Signal1": null,
+      "Signal2": null,
+      "Signal3": null,
+      "Signal4": null
+    },
+    "H23": {
+      "Signal1": {
+        "center": -0.023749999999999993,
+        "scale": 0.022980299999999936,
+        "count": 2722,
+        "retained": 2721,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 1.0,
+        "scale": 4.07715,
+        "count": 2722,
+        "retained": 2722,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 0.5,
+        "scale": 4.07715,
+        "count": 2722,
+        "retained": 2722,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 1.75,
+        "scale": 12.6021,
+        "count": 2722,
+        "retained": 2722,
+        "estimator": "MAD"
+      }
+    },
+    "H24": {
+      "Signal1": {
+        "center": -0.18437500000000004,
+        "scale": 0.021312374999999998,
+        "count": 2704,
+        "retained": 2698,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 1.5,
+        "scale": 4.07715,
+        "count": 2704,
+        "retained": 2704,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 0.0,
+        "scale": 4.4478,
+        "count": 2704,
+        "retained": 2704,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 2.25,
+        "scale": 12.046125,
+        "count": 2704,
+        "retained": 2704,
+        "estimator": "MAD"
+      }
+    },
+    "H25": {
+      "Signal1": {
+        "center": 0.11149999999999999,
+        "scale": 0.01278742499999999,
+        "count": 2693,
+        "retained": 2674,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": -1.0,
+        "scale": 4.4478,
+        "count": 2693,
+        "retained": 2693,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 0.0,
+        "scale": 4.07715,
+        "count": 2693,
+        "retained": 2693,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": -1.5,
+        "scale": 12.6021,
+        "count": 2693,
+        "retained": 2693,
+        "estimator": "MAD"
+      }
+    },
+    "H26": {
+      "Signal1": {
+        "center": -0.11249999999999993,
+        "scale": 0.018161849999999893,
+        "count": 2726,
+        "retained": 2713,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 0.0,
+        "scale": 4.07715,
+        "count": 2726,
+        "retained": 2726,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": -0.75,
+        "scale": 4.07715,
+        "count": 2726,
+        "retained": 2726,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": -1.25,
+        "scale": 12.231449999999999,
+        "count": 2726,
+        "retained": 2726,
+        "estimator": "MAD"
+      }
+    },
+    "H27": {
+      "Signal1": {
+        "center": -0.12224999999999997,
+        "scale": 0.018161849999999972,
+        "count": 2740,
+        "retained": 2729,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": -0.5,
+        "scale": 4.4478,
+        "count": 2740,
+        "retained": 2740,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": -1.0,
+        "scale": 4.07715,
+        "count": 2740,
+        "retained": 2739,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": -2.125,
+        "scale": 12.416775,
+        "count": 2740,
+        "retained": 2740,
+        "estimator": "MAD"
+      }
+    },
+    "H28": {
+      "Signal1": {
+        "center": 0.01100000000000001,
+        "scale": 0.028169400000000025,
+        "count": 2717,
+        "retained": 2716,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 0.5,
+        "scale": 4.07715,
+        "count": 2717,
+        "retained": 2717,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 0.5,
+        "scale": 4.07715,
+        "count": 2717,
+        "retained": 2717,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 2.0,
+        "scale": 12.231449999999999,
+        "count": 2717,
+        "retained": 2717,
+        "estimator": "MAD"
+      }
+    },
+    "H29": {
+      "Signal1": {
+        "center": 0.1385,
+        "scale": 0.01334340000000001,
+        "count": 2752,
+        "retained": 2741,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": -3.0,
+        "scale": 4.4478,
+        "count": 2752,
+        "retained": 2752,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": -2.0,
+        "scale": 4.4478,
+        "count": 2752,
+        "retained": 2752,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": -7.0,
+        "scale": 12.6021,
+        "count": 2752,
+        "retained": 2752,
+        "estimator": "MAD"
+      }
+    },
+    "H30": {
+      "Signal1": {
+        "center": -0.1175,
+        "scale": 0.02409225000000006,
+        "count": 2749,
+        "retained": 2748,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 1.0,
+        "scale": 3.7064999999999997,
+        "count": 2749,
+        "retained": 2744,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 1.0,
+        "scale": 3.7064999999999997,
+        "count": 2749,
+        "retained": 2745,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 3.0,
+        "scale": 11.8608,
+        "count": 2749,
+        "retained": 2748,
+        "estimator": "MAD"
+      }
+    },
+    "H31": {
+      "Signal1": {
+        "center": -0.0595,
+        "scale": 0.016679250000000055,
+        "count": 2807,
+        "retained": 2801,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 0.25,
+        "scale": 4.07715,
+        "count": 2807,
+        "retained": 2806,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 0.0,
+        "scale": 4.07715,
+        "count": 2807,
+        "retained": 2806,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 0.5,
+        "scale": 12.231449999999999,
+        "count": 2807,
+        "retained": 2806,
+        "estimator": "MAD"
+      }
+    },
+    "H32": {
+      "Signal1": {
+        "center": 0.12325000000000003,
+        "scale": 0.013714050000000052,
+        "count": 2813,
+        "retained": 2799,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 0.0,
+        "scale": 4.4478,
+        "count": 2813,
+        "retained": 2813,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 0.5,
+        "scale": 4.4478,
+        "count": 2813,
+        "retained": 2813,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 0.5,
+        "scale": 12.6021,
+        "count": 2813,
+        "retained": 2813,
+        "estimator": "MAD"
+      }
+    },
+    "H33": {
+      "Signal1": {
+        "center": 0.11199999999999999,
+        "scale": 0.016308600000000013,
+        "count": 2788,
+        "retained": 2783,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": -1.0,
+        "scale": 4.07715,
+        "count": 2788,
+        "retained": 2788,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 0.0,
+        "scale": 4.07715,
+        "count": 2788,
+        "retained": 2788,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": -1.5,
+        "scale": 12.046125,
+        "count": 2788,
+        "retained": 2788,
+        "estimator": "MAD"
+      }
+    },
+    "H34": {
+      "Signal1": {
+        "center": 0.13274999999999998,
+        "scale": 0.013714050000000052,
+        "count": 2773,
+        "retained": 2766,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 0.5,
+        "scale": 4.07715,
+        "count": 2773,
+        "retained": 2773,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 1.25,
+        "scale": 4.07715,
+        "count": 2773,
+        "retained": 2773,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 3.0,
+        "scale": 11.8608,
+        "count": 2773,
+        "retained": 2773,
+        "estimator": "MAD"
+      }
+    },
+    "H35": {
+      "Signal1": {
+        "center": 0.17375,
+        "scale": 0.01593794999999997,
+        "count": 2781,
+        "retained": 2776,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": -1.0,
+        "scale": 4.07715,
+        "count": 2781,
+        "retained": 2781,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 0.5,
+        "scale": 4.07715,
+        "count": 2781,
+        "retained": 2780,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": -0.5,
+        "scale": 12.231449999999999,
+        "count": 2781,
+        "retained": 2781,
+        "estimator": "MAD"
+      }
+    },
+    "H36": {
+      "Signal1": {
+        "center": 0.1395,
+        "scale": 0.01371405000000001,
+        "count": 2761,
+        "retained": 2754,
+        "estimator": "MAD"
+      },
+      "Signal2": {
+        "center": 0.5,
+        "scale": 4.4478,
+        "count": 2761,
+        "retained": 2761,
+        "estimator": "MAD"
+      },
+      "Signal3": {
+        "center": 1.5,
+        "scale": 4.4478,
+        "count": 2761,
+        "retained": 2761,
+        "estimator": "MAD"
+      },
+      "Signal4": {
+        "center": 3.5,
+        "scale": 12.6021,
+        "count": 2761,
+        "retained": 2761,
+        "estimator": "MAD"
+      }
+    }
+  },
+  "minimum_readings": {
+    "H01": 10,
+    "H02": 10,
+    "H03": 10,
+    "H04": 10,
+    "H05": 10,
+    "H06": 10,
+    "H07": 10,
+    "H08": 10,
+    "H09": 10,
+    "H10": 10,
+    "H11": 10,
+    "H12": 10,
+    "H13": 10,
+    "H14": 10,
+    "H15": 10,
+    "H16": 10,
+    "H17": 10,
+    "H18": 10,
+    "H19": 10,
+    "H20": 10,
+    "H21": 10,
+    "H22": 10,
+    "H23": 10,
+    "H24": 10,
+    "H25": 10,
+    "H26": 10,
+    "H27": 10,
+    "H28": 10,
+    "H29": 10,
+    "H30": 10,
+    "H31": 10,
+    "H32": 10,
+    "H33": 10,
+    "H34": 10,
+    "H35": 10,
+    "H36": 10
+  },
+  "fit_first_endpoint": 1739145770,
+  "fit_last_endpoint": 1740351440
+}

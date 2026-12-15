@@ -1,0 +1,254 @@
+{
+  "version": "own_history_bounded_common_v1",
+  "config": {
+    "minimum_reference_windows": 200,
+    "minimum_peers": 3,
+    "support_fraction": 0.6,
+    "consensus_fraction": 0.7,
+    "agreement_scales": 2.5,
+    "epsilon": 1e-09
+  },
+  "references": {
+    "H01": {
+      "center": -0.4305,
+      "scale": 0.017791200000000014,
+      "count": 2754,
+      "retained": 2754,
+      "estimator": "MAD"
+    },
+    "H02": null,
+    "H03": {
+      "center": -0.465,
+      "scale": 0.022980299999999936,
+      "count": 2719,
+      "retained": 2719,
+      "estimator": "MAD"
+    },
+    "H04": {
+      "center": -0.41450000000000004,
+      "scale": 0.013343399999999929,
+      "count": 2719,
+      "retained": 2719,
+      "estimator": "MAD"
+    },
+    "H05": {
+      "center": -0.398,
+      "scale": 0.02223900000000002,
+      "count": 2751,
+      "retained": 2751,
+      "estimator": "MAD"
+    },
+    "H06": {
+      "center": -0.4805,
+      "scale": 0.014826000000000013,
+      "count": 2735,
+      "retained": 2733,
+      "estimator": "MAD"
+    },
+    "H07": {
+      "center": -0.485,
+      "scale": 0.017049900000000014,
+      "count": 2716,
+      "retained": 2716,
+      "estimator": "MAD"
+    },
+    "H08": {
+      "center": -0.308,
+      "scale": 0.008895600000000007,
+      "count": 2746,
+      "retained": 2729,
+      "estimator": "MAD"
+    },
+    "H09": {
+      "center": -0.2005,
+      "scale": 0.006671700000000005,
+      "count": 2410,
+      "retained": 2398,
+      "estimator": "MAD"
+    },
+    "H10": {
+      "center": -0.489,
+      "scale": 0.02372160000000002,
+      "count": 2727,
+      "retained": 2727,
+      "estimator": "MAD"
+    },
+    "H11": {
+      "center": -0.355,
+      "scale": 0.01186080000000001,
+      "count": 2737,
+      "retained": 2737,
+      "estimator": "MAD"
+    },
+    "H12": {
+      "center": -0.5845,
+      "scale": 0.02075640000000002,
+      "count": 2740,
+      "retained": 2698,
+      "estimator": "MAD"
+    },
+    "H13": {
+      "center": -0.6165,
+      "scale": 0.009636899999999926,
+      "count": 2703,
+      "retained": 2644,
+      "estimator": "MAD"
+    },
+    "H14": {
+      "center": -0.268,
+      "scale": 0.009636900000000007,
+      "count": 2709,
+      "retained": 2690,
+      "estimator": "MAD"
+    },
+    "H15": {
+      "center": -0.27125,
+      "scale": 0.01074885000000005,
+      "count": 2722,
+      "retained": 2700,
+      "estimator": "MAD"
+    },
+    "H16": {
+      "center": -0.2955,
+      "scale": 0.009636900000000007,
+      "count": 2695,
+      "retained": 2671,
+      "estimator": "MAD"
+    },
+    "H17": {
+      "center": -0.41550000000000004,
+      "scale": 0.012602099999999929,
+      "count": 2705,
+      "retained": 2703,
+      "estimator": "MAD"
+    },
+    "H18": {
+      "center": -0.293,
+      "scale": 0.01111950000000001,
+      "count": 2720,
+      "retained": 2720,
+      "estimator": "MAD"
+    },
+    "H19": {
+      "center": -0.299,
+      "scale": 0.01111950000000001,
+      "count": 2741,
+      "retained": 2724,
+      "estimator": "MAD"
+    },
+    "H20": {
+      "center": -0.2675,
+      "scale": 0.01260210000000001,
+      "count": 2741,
+      "retained": 2741,
+      "estimator": "MAD"
+    },
+    "H21": {
+      "center": -0.654,
+      "scale": 0.0214977000000001,
+      "count": 2727,
+      "retained": 2727,
+      "estimator": "MAD"
+    },
+    "H22": null,
+    "H23": {
+      "center": -0.3965,
+      "scale": 0.01334340000000001,
+      "count": 2736,
+      "retained": 2730,
+      "estimator": "MAD"
+    },
+    "H24": {
+      "center": -0.5575000000000001,
+      "scale": 0.018532500000000098,
+      "count": 2721,
+      "retained": 2721,
+      "estimator": "MAD"
+    },
+    "H25": {
+      "center": -0.2795,
+      "scale": 0.009636900000000007,
+      "count": 2711,
+      "retained": 2641,
+      "estimator": "MAD"
+    },
+    "H26": {
+      "center": -0.4845,
+      "scale": 0.01482599999999993,
+      "count": 2744,
+      "retained": 2744,
+      "estimator": "MAD"
+    },
+    "H27": {
+      "center": -0.4955,
+      "scale": 0.014084700000000012,
+      "count": 2758,
+      "retained": 2758,
+      "estimator": "MAD"
+    },
+    "H28": {
+      "center": -0.3735,
+      "scale": 0.02372160000000002,
+      "count": 2734,
+      "retained": 2734,
+      "estimator": "MAD"
+    },
+    "H29": {
+      "center": -0.252,
+      "scale": 0.006671700000000005,
+      "count": 2768,
+      "retained": 2768,
+      "estimator": "MAD"
+    },
+    "H30": {
+      "center": -0.492,
+      "scale": 0.022980300000000103,
+      "count": 2763,
+      "retained": 2763,
+      "estimator": "MAD"
+    },
+    "H31": {
+      "center": -0.433,
+      "scale": 0.01037820000000001,
+      "count": 2826,
+      "retained": 2820,
+      "estimator": "MAD"
+    },
+    "H32": {
+      "center": -0.266,
+      "scale": 0.008895600000000007,
+      "count": 2835,
+      "retained": 2826,
+      "estimator": "MAD"
+    },
+    "H33": {
+      "center": -0.2755,
+      "scale": 0.009636900000000007,
+      "count": 2806,
+      "retained": 2720,
+      "estimator": "MAD"
+    },
+    "H34": {
+      "center": -0.2565,
+      "scale": 0.01111950000000001,
+      "count": 2789,
+      "retained": 2784,
+      "estimator": "MAD"
+    },
+    "H35": {
+      "center": -0.217,
+      "scale": 0.008895600000000007,
+      "count": 2798,
+      "retained": 2791,
+      "estimator": "MAD"
+    },
+    "H36": {
+      "center": -0.2505,
+      "scale": 0.009636900000000007,
+      "count": 2777,
+      "retained": 2777,
+      "estimator": "MAD"
+    }
+  },
+  "central_cutoff": 3.5
+}

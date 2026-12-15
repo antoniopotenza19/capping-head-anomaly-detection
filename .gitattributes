@@ -1,0 +1,30 @@
+# Avvio con doppio clic: fine riga corretti per il sistema che li esegue.
+*.command text eol=lf
+*.cmd text eol=crlf
+
+# Preserve manuscript and receipt bytes across operating systems.
+thesis/** -text
+output/pdf/*.pdf -text
+output/pdf/*.json -text
+docs/examples/final-model-run/runs/** -text
+models/final/** -text
+
+# Treat graphics and archives as binary in diffs and merges.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+
+.gitignore text eol=lf
+
+# Preserve the exact bytes referenced by the G freeze and parity fixtures.
+backend/app/analytics/*.py -text
+backend/app/ml/*.py -text
+backend/scripts/run_plant_head_signal1_neural_ablation.py -text
+backend/scripts/run_plant_history_signal1_guard.py -text
+backend/scripts/validate_plant_history_signal1_guard.py -text
+backend/tests_final/fixtures/training_fit_before_stages.py -text
+backend/tests_final/test_head_signal1_history_guard.py -text
+backend/tests_final/test_head_signal1_neural_ablation.py -text
+backend/tests_final/test_head_signal1_regimes.py -text
