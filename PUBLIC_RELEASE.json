@@ -30,8 +30,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "7c6df95877945e83b674a97c2731e4968e70d6358a13ead1cb79cce7ee2fb5f8",
-      "bytes": 23789
+      "sha256": "974feac7f7e8607604a1b5bda2b4858e092961dead548046ddac663c8e373d0e",
+      "bytes": 23803
     },
     {
       "path": "backend/app/__init__.py",
@@ -740,18 +740,18 @@
     },
     {
       "path": "docs/images/app-saved-analysis.png",
-      "sha256": "c84a126acd2305f6cf3a697978bca750f32439c589076db77092a1d37e6ff3f7",
-      "bytes": 98984
+      "sha256": "d1fe4b2714f3ba08ca763e959627554af301499641ef2f42dd1d0a8f49686e6a",
+      "bytes": 126885
     },
     {
       "path": "docs/images/banner.svg",
-      "sha256": "0b85aaaa4a2597ea246f7851af7edf7384eafc851c168732372a941a970c734a",
-      "bytes": 2400
+      "sha256": "bab584b4f007949525b7986f9a4dd6a490c4fd4c62c6bbcadbd3476c12f3ea24",
+      "bytes": 8169
     },
     {
-      "path": "docs/images/capper-overview.png",
-      "sha256": "45bcb36f3c3ce6357eb710b39ea585cf1dc31e8d83f0665fa4876d10700470a2",
-      "bytes": 99221
+      "path": "docs/images/capper-overview.svg",
+      "sha256": "05fbab8521fe1b7ae64dc0634de19ef70301c7131714469ab88316d31c37cb08",
+      "bytes": 16969
     },
     {
       "path": "docs/images/diagram-architecture.svg",
@@ -799,24 +799,24 @@
       "bytes": 5955
     },
     {
-      "path": "docs/images/masked-training.png",
-      "sha256": "c24944f46be367b2a245967d03606bb381ef444dfe294a5c27139564f49f7927",
-      "bytes": 61300
+      "path": "docs/images/masked-training.svg",
+      "sha256": "604ebb05d65dc7b3733386ec82a081877ba16c7f49a405c6d55ff48a8c87d6ec",
+      "bytes": 13602
     },
     {
-      "path": "docs/images/robust-scaling.png",
-      "sha256": "c09d270aff653ee1b2d1f76ffd7a00597b4dc18bc67aad2f6c08f61245034a9f",
-      "bytes": 49489
+      "path": "docs/images/robust-scaling.svg",
+      "sha256": "7c3fdb2e3c31eb9f5c82f97bd60521cb52ff6d9e97bd07876d2d332235215af8",
+      "bytes": 16049
     },
     {
-      "path": "docs/images/segmentation.png",
-      "sha256": "b78c7306eca3a6307f8fe25da77e9ec152efe87127d86da3abf2b59177dedf4d",
-      "bytes": 52998
+      "path": "docs/images/segmentation.svg",
+      "sha256": "585923d09b6efbdcf6f9f5976f7918459b6f243a9b522edb94874c7602aacc15",
+      "bytes": 18965
     },
     {
-      "path": "docs/images/shift-compensation.png",
-      "sha256": "05fc7fc7f53ac35ba90b9a9034f8cf2894613543bb195b6b9b34499ad42b5806",
-      "bytes": 54732
+      "path": "docs/images/shift-compensation.svg",
+      "sha256": "4aca6a84fe4ed964e514cbd35a9af64b3da660a16dd455e220fa510f2bfe6d49",
+      "bytes": 14780
     },
     {
       "path": "frontend/THIRD_PARTY_NOTICES.txt",

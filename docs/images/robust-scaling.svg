@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="552" viewBox="0 0 1000 552" role="img" aria-label="Classical versus robust z-score of the same value when 10% of the reference comes from a shifted episode">
+<title>Classical versus robust z-score of the same value when 10% of the reference comes from a shifted episode</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12293A"/><stop offset="1" stop-color="#1C3542"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.045"/></pattern>
+<filter id="sh" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.28"/></filter>
+<marker id="a-79AFC4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#79AFC4"/></marker><marker id="a-E2B076" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#E2B076"/></marker><marker id="a-87A2AF" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#87A2AF"/></marker><marker id="a-D98A74" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#D98A74"/></marker><marker id="a-8DBE9B" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#8DBE9B"/></marker>
+</defs>
+<rect width="1000" height="552" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="552" rx="18" fill="url(#dots)"/>
+<rect x="32" y="30" width="22" height="3" rx="1.5" fill="#E2B076"/>
+<text x="64.0" y="36.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2B076" text-anchor="start" letter-spacing="1.6">ROBUST SCALING</text>
+<text x="32.0" y="66.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">The same value on two rulers</text>
+<text x="80.0" y="304.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#87A2AF" text-anchor="end">0</text>
+<line x1="90" y1="214.3" x2="970" y2="214.3" stroke="#24414F" stroke-width="1"/>
+<text x="80.0" y="218.3" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#87A2AF" text-anchor="end">40</text>
+<line x1="90" y1="128.6" x2="970" y2="128.6" stroke="#24414F" stroke-width="1"/>
+<text x="80.0" y="132.6" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#87A2AF" text-anchor="end">80</text>
+<rect x="167.7" y="295.7" width="9.3" height="4.3" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="188.7" y="297.9" width="9.3" height="2.1" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="199.1" y="295.7" width="9.3" height="4.3" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="209.6" y="282.9" width="9.3" height="17.1" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="220.1" y="282.9" width="9.3" height="17.1" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="230.6" y="272.1" width="9.3" height="27.9" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="241.1" y="272.1" width="9.3" height="27.9" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="251.5" y="255.0" width="9.3" height="45.0" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="262.0" y="235.7" width="9.3" height="64.3" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="272.5" y="244.3" width="9.3" height="55.7" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="283.0" y="210.0" width="9.3" height="90.0" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="293.5" y="167.1" width="9.3" height="132.9" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="303.9" y="145.7" width="9.3" height="154.3" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="314.4" y="132.9" width="9.3" height="167.1" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="324.9" y="128.6" width="9.3" height="171.4" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="335.4" y="160.7" width="9.3" height="139.3" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="345.9" y="120.0" width="9.3" height="180.0" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="356.3" y="177.9" width="9.3" height="122.1" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="366.8" y="195.0" width="9.3" height="105.0" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="377.3" y="173.6" width="9.3" height="126.4" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="387.8" y="235.7" width="9.3" height="64.3" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="398.3" y="231.4" width="9.3" height="68.6" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="408.7" y="255.0" width="9.3" height="45.0" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="419.2" y="259.3" width="9.3" height="40.7" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="429.7" y="276.4" width="9.3" height="23.6" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="440.2" y="289.3" width="9.3" height="10.7" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="450.6" y="287.1" width="9.3" height="12.9" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="461.1" y="293.6" width="9.3" height="6.4" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="492.6" y="297.9" width="9.3" height="2.1" rx="1.5" fill="#6E8C99" fill-opacity="1.0"/>
+<rect x="639.3" y="295.7" width="9.3" height="4.3" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="660.2" y="295.7" width="9.3" height="4.3" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="670.7" y="297.9" width="9.3" height="2.1" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="681.2" y="291.4" width="9.3" height="8.6" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="691.7" y="293.6" width="9.3" height="6.4" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="702.1" y="291.4" width="9.3" height="8.6" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="712.6" y="295.7" width="9.3" height="4.3" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="723.1" y="291.4" width="9.3" height="8.6" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="733.6" y="282.9" width="9.3" height="17.1" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="744.1" y="287.1" width="9.3" height="12.9" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="754.5" y="293.6" width="9.3" height="6.4" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="765.0" y="291.4" width="9.3" height="8.6" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="775.5" y="272.1" width="9.3" height="27.9" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="786.0" y="287.1" width="9.3" height="12.9" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="796.5" y="291.4" width="9.3" height="8.6" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="806.9" y="280.7" width="9.3" height="19.3" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="817.4" y="287.1" width="9.3" height="12.9" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="827.9" y="291.4" width="9.3" height="8.6" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="838.4" y="295.7" width="9.3" height="4.3" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="848.9" y="293.6" width="9.3" height="6.4" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="859.3" y="293.6" width="9.3" height="6.4" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="869.8" y="297.9" width="9.3" height="2.1" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="880.3" y="295.7" width="9.3" height="4.3" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<rect x="890.8" y="291.4" width="9.3" height="8.6" rx="1.5" fill="#6E8C99" fill-opacity="0.65"/>
+<line x1="90" y1="300" x2="970" y2="300" stroke="#2B4A59" stroke-width="1.5"/>
+<text x="784.2" y="235.7" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B7CAD3" text-anchor="middle">10 % of the reference</text>
+<text x="784.2" y="252.7" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B7CAD3" text-anchor="middle">from a shifted episode</text>
+<text x="34" y="210.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#87A2AF" text-anchor="middle" transform="rotate(-90 34 210.0)">Reference observations</text>
+<rect x="94.4" y="334.0" width="569.5" height="46.0" rx="8" fill="#E2B076" fill-opacity="0.1"/>
+<line x1="90" y1="360" x2="970" y2="360" stroke="#E2B076" stroke-width="2"/>
+<line x1="236.8" y1="353" x2="236.8" y2="367" stroke="#E2B076" stroke-width="1.6" stroke-linecap="round"/>
+<text x="236.8" y="382.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#87A2AF" text-anchor="middle">-1</text>
+<line x1="379.2" y1="353" x2="379.2" y2="367" stroke="#E2B076" stroke-width="2.4" stroke-linecap="round"/>
+<text x="379.2" y="382.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#87A2AF" text-anchor="middle">0</text>
+<line x1="521.6" y1="353" x2="521.6" y2="367" stroke="#E2B076" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="663.9" y1="353" x2="663.9" y2="367" stroke="#E2B076" stroke-width="1.6" stroke-linecap="round"/>
+<text x="663.9" y="382.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#87A2AF" text-anchor="middle">+2</text>
+<line x1="806.3" y1="353" x2="806.3" y2="367" stroke="#E2B076" stroke-width="1.6" stroke-linecap="round"/>
+<text x="806.3" y="382.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#87A2AF" text-anchor="middle">+3</text>
+<text x="99.8" y="348.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#E2B076" text-anchor="start">mean ± k · SD</text>
+<text x="540.0" y="348.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="start">z = 1.1: looks ordinary</text>
+<rect x="228.9" y="414.0" width="225.8" height="46.0" rx="8" fill="#79AFC4" fill-opacity="0.1"/>
+<line x1="90" y1="440" x2="970" y2="440" stroke="#79AFC4" stroke-width="2"/>
+<line x1="172.5" y1="433" x2="172.5" y2="447" stroke="#79AFC4" stroke-width="1.6" stroke-linecap="round"/>
+<text x="172.5" y="462.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#87A2AF" text-anchor="middle">-3</text>
+<line x1="228.9" y1="433" x2="228.9" y2="447" stroke="#79AFC4" stroke-width="1.6" stroke-linecap="round"/>
+<text x="228.9" y="462.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#87A2AF" text-anchor="middle">-2</text>
+<line x1="285.4" y1="433" x2="285.4" y2="447" stroke="#79AFC4" stroke-width="1.6" stroke-linecap="round"/>
+<text x="285.4" y="462.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#87A2AF" text-anchor="middle">-1</text>
+<line x1="341.8" y1="433" x2="341.8" y2="447" stroke="#79AFC4" stroke-width="2.4" stroke-linecap="round"/>
+<text x="341.8" y="462.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#87A2AF" text-anchor="middle">0</text>
+<line x1="398.3" y1="433" x2="398.3" y2="447" stroke="#79AFC4" stroke-width="1.6" stroke-linecap="round"/>
+<text x="398.3" y="462.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#87A2AF" text-anchor="middle">+1</text>
+<line x1="454.7" y1="433" x2="454.7" y2="447" stroke="#79AFC4" stroke-width="1.6" stroke-linecap="round"/>
+<text x="454.7" y="462.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#87A2AF" text-anchor="middle">+2</text>
+<line x1="511.2" y1="433" x2="511.2" y2="447" stroke="#79AFC4" stroke-width="1.6" stroke-linecap="round"/>
+<text x="99.8" y="428.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#79AFC4" text-anchor="start">median ± k · 1.4826 · MAD</text>
+<text x="540.0" y="428.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="start">z = 3.3: clearly unusual</text>
+<line x1="530.0" y1="110" x2="530.0" y2="482" stroke="#FFFFFF" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="540.0" y="124.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start">new value x = 14</text>
+<text x="138.9" y="504.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#87A2AF" text-anchor="middle">6</text>
+<text x="236.7" y="504.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#87A2AF" text-anchor="middle">8</text>
+<text x="334.4" y="504.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#87A2AF" text-anchor="middle">10</text>
+<text x="432.2" y="504.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#87A2AF" text-anchor="middle">12</text>
+<text x="530.0" y="504.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#87A2AF" text-anchor="middle">14</text>
+<text x="627.8" y="504.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#87A2AF" text-anchor="middle">16</text>
+<text x="725.6" y="504.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#87A2AF" text-anchor="middle">18</text>
+<text x="823.3" y="504.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#87A2AF" text-anchor="middle">20</text>
+<text x="921.1" y="504.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#87A2AF" text-anchor="middle">22</text>
+<line x1="90" y1="486" x2="970" y2="486" stroke="#2B4A59" stroke-width="1.5"/>
+<text x="530.0" y="530.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#87A2AF" text-anchor="middle">Measurement (a.u.) · ruler ticks in z units · shading |z| ≤ 2</text>
+</svg>

@@ -18,8 +18,8 @@ The model is a **shared masked autoencoder with bounded common-shift compensatio
 ## Problem setting
 
 <p align="center">
-  <img src="docs/images/capper-overview.png" alt="Top view of a rotary capper and side view of one capping head with the four recorded signals" width="90%">
-  <br><sub>Generic rotary capper and capping head, from the thesis. It does not depict any specific manufacturer's machine.</sub>
+  <img src="docs/images/capper-overview.svg" alt="Top view of a rotary capper and side view of one capping head with the four recorded signals" width="100%">
+  <br><sub>Generic rotary capper and capping head, redrawn from the thesis. It does not depict any specific manufacturer's machine.</sub>
 </p>
 
 - **The unit of analysis is one head in one window.** A capper runs many heads on one carousel. A single head that drifts can be hidden in machine-level aggregates.
@@ -54,7 +54,7 @@ Each machine provides two daily Parquet sources: one measurement file per head a
 `Signal1` is a measured signal. *Standby* is a controller state: an interval in which all heads are in Standby is excluded and closes a segment.
 
 <p align="center">
-  <img src="docs/images/segmentation.png" alt="Segmentation of a signal at a gap, a restart and an all-head Standby interval; windows never cross a segment boundary" width="80%">
+  <img src="docs/images/segmentation.svg" alt="Segmentation of a signal at a gap, a restart and an all-head Standby interval; windows never cross a segment boundary" width="100%">
   <br><sub>Illustrative, synthetic data. Gaps, restarts and all-head Standby intervals close a segment; windows never cross a boundary.</sub>
 </p>
 
@@ -98,7 +98,7 @@ $$
 Subtracting the peer median removes movements shared by all heads, such as many recipe changes. The median and MAD limit the influence of the episodes contained in the reference. A zero, non-finite or too-small scale makes the input unevaluable rather than large.
 
 <p align="center">
-  <img src="docs/images/robust-scaling.png" alt="Classical versus robust z-score of the same value when 10% of the reference comes from a shifted episode" width="72%">
+  <img src="docs/images/robust-scaling.svg" alt="Classical versus robust z-score of the same value when 10% of the reference comes from a shifted episode" width="100%">
   <br><sub>Illustrative, synthetic data. A shifted episode inflates the standard deviation (z = 1.1). The MAD-based scale is barely affected (z = 3.3).</sub>
 </p>
 
@@ -119,7 +119,7 @@ Here $g_h$ is the median of the eligible peers' departures from their own refere
 </p>
 
 <p align="center">
-  <img src="docs/images/shift-compensation.png" alt="Four cases of the compensation rule: head moves further than the group, less than the group, against the group, or peers do not agree" width="90%">
+  <img src="docs/images/shift-compensation.svg" alt="Four cases of the compensation rule: head moves further than the group, less than the group, against the group, or peers do not agree" width="100%">
   <br><sub>Illustrative, standardised units. (a) The excess beyond the group stays visible. (b) Removal is capped at the head's own movement. (c) Opposite direction: kept in full. (d) No agreement: kept in full.</sub>
 </p>
 
@@ -140,7 +140,7 @@ $$
 $$
 
 <p align="center">
-  <img src="docs/images/masked-training.png" alt="Intact and masked training examples through the 4-8-2-8-4 network" width="90%">
+  <img src="docs/images/masked-training.svg" alt="Intact and masked training examples through the 4-8-2-8-4 network" width="100%">
 </p>
 
 **Sample weighting.** Each window from head $h$ on machine $m$ is weighted by $w_{mh} = 1/(M\,H_m\,n_{mh})$. Here $M$ is the number of machines, $H_m$ the number of heads on machine $m$ and $n_{mh}$ the window count of the head. Every machine therefore receives equal total weight, split equally among its heads, however much production each one recorded. The weights are rescaled to mean 1 and multiply the per-window loss before the batch mean.
@@ -228,7 +228,7 @@ The model stays frozen. Weights, references and thresholds never change, and not
 </p>
 
 <p align="center">
-  <img src="docs/images/app-saved-analysis.png" alt="Saved analysis in the application: per-head tiles, score, threshold and windows above threshold" width="90%">
+  <img src="docs/images/app-saved-analysis.png" alt="Saved analysis in the application: per-head tiles, score, threshold and windows above threshold" width="100%">
   <br><sub>A synthetic example saved in the repository. Blue line: score. Dashed line: stored threshold. Pink points: windows above threshold. On synthetic data almost every window is above threshold, which is expected.</sub>
 </p>
 

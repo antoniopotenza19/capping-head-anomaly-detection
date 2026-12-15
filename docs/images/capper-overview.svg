@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="Top view of a rotary capper and side view of one capping head with the four recorded signals">
+<title>Top view of a rotary capper and side view of one capping head with the four recorded signals</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12293A"/><stop offset="1" stop-color="#1C3542"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.045"/></pattern>
+<filter id="sh" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.28"/></filter>
+<marker id="a-79AFC4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#79AFC4"/></marker><marker id="a-E2B076" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#E2B076"/></marker><marker id="a-87A2AF" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#87A2AF"/></marker><marker id="a-D98A74" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#D98A74"/></marker><marker id="a-8DBE9B" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#8DBE9B"/></marker>
+</defs>
+<rect width="1000" height="520" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="520" rx="18" fill="url(#dots)"/>
+<rect x="32" y="30" width="22" height="3" rx="1.5" fill="#E2B076"/>
+<text x="64.0" y="36.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2B076" text-anchor="start" letter-spacing="1.6">MACHINE</text>
+<text x="32.0" y="66.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">A rotary capper and one capping head</text>
+<rect x="24.0" y="92.0" width="590.0" height="404.0" rx="14" fill="#FFFFFF" stroke="#2B4A59" stroke-width="1.2" fill-opacity="0.025"/>
+<text x="40.0" y="116.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#E2B076" text-anchor="start" letter-spacing="1.2">(a)</text>
+<text x="61.5" y="116.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#87A2AF" text-anchor="start" letter-spacing="1.4">ROTARY CAPPER, TOP VIEW</text>
+<rect x="626.0" y="92.0" width="350.0" height="404.0" rx="14" fill="#FFFFFF" stroke="#2B4A59" stroke-width="1.2" fill-opacity="0.025"/>
+<text x="642.0" y="116.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#E2B076" text-anchor="start" letter-spacing="1.2">(b)</text>
+<text x="664.2" y="116.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#87A2AF" text-anchor="start" letter-spacing="1.4">ONE CAPPING HEAD, SIDE VIEW</text>
+<line x1="48.6" y1="419.7" x2="589.4" y2="419.7" stroke="#2B4A59" stroke-width="1.5"/>
+<line x1="48.6" y1="398.9" x2="589.4" y2="398.9" stroke="#2B4A59" stroke-width="1.5"/>
+<circle cx="48.6" cy="409.3" r="6.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="66.3" cy="409.3" r="6.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="84.0" cy="409.3" r="6.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="101.6" cy="409.3" r="6.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="119.3" cy="409.3" r="6.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="137.0" cy="409.3" r="6.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="154.7" cy="409.3" r="6.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="172.4" cy="409.3" r="6.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="464.6" cy="409.3" r="6.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="482.3" cy="409.3" r="6.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="500.0" cy="409.3" r="6.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="517.6" cy="409.3" r="6.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="535.3" cy="409.3" r="6.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="553.0" cy="409.3" r="6.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="570.7" cy="409.3" r="6.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="588.4" cy="409.3" r="6.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<path d="M246.2,434.3 L391.8,434.3" fill="none" stroke="#87A2AF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-87A2AF)"/>
+<text x="319.0" y="456.3" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#87A2AF" text-anchor="middle">bottles on the conveyor</text>
+<circle cx="227.8" cy="358.4" r="43.7" fill="#17303C" stroke="#3A6678" stroke-width="1.5"/>
+<circle cx="268.2" cy="341.7" r="8.8" fill="#1C3542" stroke="#87A2AF" stroke-width="1"/>
+<circle cx="268.2" cy="341.7" r="5.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="244.5" cy="318.0" r="8.8" fill="#1C3542" stroke="#87A2AF" stroke-width="1"/>
+<circle cx="211.1" cy="318.0" r="8.8" fill="#1C3542" stroke="#87A2AF" stroke-width="1"/>
+<circle cx="211.1" cy="318.0" r="5.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="187.5" cy="341.7" r="8.8" fill="#1C3542" stroke="#87A2AF" stroke-width="1"/>
+<circle cx="187.5" cy="375.1" r="8.8" fill="#1C3542" stroke="#87A2AF" stroke-width="1"/>
+<circle cx="187.5" cy="375.1" r="5.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="211.1" cy="398.7" r="8.8" fill="#1C3542" stroke="#87A2AF" stroke-width="1"/>
+<circle cx="244.5" cy="398.7" r="8.8" fill="#1C3542" stroke="#87A2AF" stroke-width="1"/>
+<circle cx="244.5" cy="398.7" r="5.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="268.2" cy="375.1" r="8.8" fill="#1C3542" stroke="#87A2AF" stroke-width="1"/>
+<text x="173.7" y="314.7" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#87A2AF" text-anchor="end">infeed</text>
+<text x="173.7" y="329.7" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#87A2AF" text-anchor="end">starwheel</text>
+<circle cx="410.2" cy="358.4" r="43.7" fill="#17303C" stroke="#3A6678" stroke-width="1.5"/>
+<circle cx="450.5" cy="341.7" r="8.8" fill="#1C3542" stroke="#87A2AF" stroke-width="1"/>
+<circle cx="450.5" cy="341.7" r="5.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="426.9" cy="318.0" r="8.8" fill="#1C3542" stroke="#87A2AF" stroke-width="1"/>
+<circle cx="393.5" cy="318.0" r="8.8" fill="#1C3542" stroke="#87A2AF" stroke-width="1"/>
+<circle cx="393.5" cy="318.0" r="5.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="369.8" cy="341.7" r="8.8" fill="#1C3542" stroke="#87A2AF" stroke-width="1"/>
+<circle cx="369.8" cy="375.1" r="8.8" fill="#1C3542" stroke="#87A2AF" stroke-width="1"/>
+<circle cx="369.8" cy="375.1" r="5.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="393.5" cy="398.7" r="8.8" fill="#1C3542" stroke="#87A2AF" stroke-width="1"/>
+<circle cx="426.9" cy="398.7" r="8.8" fill="#1C3542" stroke="#87A2AF" stroke-width="1"/>
+<circle cx="426.9" cy="398.7" r="5.2" fill="#1C3542" stroke="#B7CAD3" stroke-width="1"/>
+<circle cx="450.5" cy="375.1" r="8.8" fill="#1C3542" stroke="#87A2AF" stroke-width="1"/>
+<text x="464.3" y="314.7" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#87A2AF" text-anchor="start">outfeed</text>
+<text x="464.3" y="329.7" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#87A2AF" text-anchor="start">starwheel</text>
+<circle cx="319.0" cy="267.2" r="104.0" fill="#203E4D" stroke="#3A6678" stroke-width="1.5" filter="url(#sh)"/>
+<circle cx="319.0" cy="267.2" r="37.4" fill="#1C3542" stroke="#2B4A59" stroke-width="1.2"/>
+<text x="319.0" y="271.2" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#87A2AF" text-anchor="middle">carousel</text>
+<circle cx="404.3" cy="267.2" r="13.0" fill="#17303C" stroke="#79AFC4" stroke-width="1.4"/>
+<circle cx="404.3" cy="267.2" r="4.7" fill="#79AFC4"/>
+<circle cx="397.8" cy="234.6" r="13.0" fill="#17303C" stroke="#79AFC4" stroke-width="1.4"/>
+<circle cx="397.8" cy="234.6" r="4.7" fill="#79AFC4"/>
+<circle cx="379.3" cy="206.9" r="13.0" fill="#17303C" stroke="#79AFC4" stroke-width="1.4"/>
+<circle cx="379.3" cy="206.9" r="4.7" fill="#79AFC4"/>
+<circle cx="351.6" cy="188.4" r="13.0" fill="#E2B076" stroke="#E2B076" stroke-width="1.4"/>
+<circle cx="351.6" cy="188.4" r="4.7" fill="#1C3542"/>
+<circle cx="319.0" cy="181.9" r="13.0" fill="#17303C" stroke="#79AFC4" stroke-width="1.4"/>
+<circle cx="319.0" cy="181.9" r="4.7" fill="#79AFC4"/>
+<circle cx="286.4" cy="188.4" r="13.0" fill="#17303C" stroke="#79AFC4" stroke-width="1.4"/>
+<circle cx="286.4" cy="188.4" r="4.7" fill="#79AFC4"/>
+<circle cx="258.7" cy="206.9" r="13.0" fill="#17303C" stroke="#79AFC4" stroke-width="1.4"/>
+<circle cx="258.7" cy="206.9" r="4.7" fill="#79AFC4"/>
+<circle cx="240.2" cy="234.6" r="13.0" fill="#17303C" stroke="#79AFC4" stroke-width="1.4"/>
+<circle cx="240.2" cy="234.6" r="4.7" fill="#79AFC4"/>
+<circle cx="233.7" cy="267.2" r="13.0" fill="#17303C" stroke="#79AFC4" stroke-width="1.4"/>
+<circle cx="233.7" cy="267.2" r="4.7" fill="#79AFC4"/>
+<circle cx="240.2" cy="299.8" r="13.0" fill="#17303C" stroke="#79AFC4" stroke-width="1.4"/>
+<circle cx="240.2" cy="299.8" r="4.7" fill="#79AFC4"/>
+<circle cx="258.7" cy="327.5" r="13.0" fill="#17303C" stroke="#79AFC4" stroke-width="1.4"/>
+<circle cx="258.7" cy="327.5" r="4.7" fill="#79AFC4"/>
+<circle cx="286.4" cy="346.0" r="13.0" fill="#17303C" stroke="#79AFC4" stroke-width="1.4"/>
+<circle cx="286.4" cy="346.0" r="4.7" fill="#79AFC4"/>
+<circle cx="319.0" cy="352.5" r="13.0" fill="#17303C" stroke="#79AFC4" stroke-width="1.4"/>
+<circle cx="319.0" cy="352.5" r="4.7" fill="#79AFC4"/>
+<circle cx="351.6" cy="346.0" r="13.0" fill="#17303C" stroke="#79AFC4" stroke-width="1.4"/>
+<circle cx="351.6" cy="346.0" r="4.7" fill="#79AFC4"/>
+<circle cx="379.3" cy="327.5" r="13.0" fill="#17303C" stroke="#79AFC4" stroke-width="1.4"/>
+<circle cx="379.3" cy="327.5" r="4.7" fill="#79AFC4"/>
+<circle cx="397.8" cy="299.8" r="13.0" fill="#17303C" stroke="#79AFC4" stroke-width="1.4"/>
+<circle cx="397.8" cy="299.8" r="4.7" fill="#79AFC4"/>
+<path d="M267.0,300.5 Q319.0,329.6 371.0,300.5" fill="none" stroke="#87A2AF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-87A2AF)"/>
+<path d="M367.6,180.4 L409.8,152.8 Q409.8,152.8 409.8,152.8 L417.8,152.8" fill="none" stroke="#E2B076" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="423.8" y="149.8" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#E2B076" text-anchor="start">capping head</text>
+<text x="423.8" y="165.8" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#87A2AF" text-anchor="start">logical identifier Hxx</text>
+<rect x="732.6" y="128.9" width="70.8" height="53.1" rx="8" fill="#203E4D" stroke="#3A6678" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="762.7" y="182.0" width="10.6" height="63.7" rx="2" fill="#5F7F8E"/>
+<polygon points="745.6,245.7 790.4,245.7 795.1,264.6 740.9,264.6" fill="#2A5062" stroke="#3A6678" stroke-width="1.2"/>
+<rect x="746.8" y="264.6" width="42.5" height="20.1" rx="3" fill="#E2B076"/>
+<line x1="753.8" y1="267.0" x2="753.8" y2="282.3" stroke="#3A3326" stroke-width="1.2"/>
+<line x1="760.9" y1="267.0" x2="760.9" y2="282.3" stroke="#3A3326" stroke-width="1.2"/>
+<line x1="768.0" y1="267.0" x2="768.0" y2="282.3" stroke="#3A3326" stroke-width="1.2"/>
+<line x1="775.1" y1="267.0" x2="775.1" y2="282.3" stroke="#3A3326" stroke-width="1.2"/>
+<line x1="782.2" y1="267.0" x2="782.2" y2="282.3" stroke="#3A3326" stroke-width="1.2"/>
+<polygon points="783.3,284.7 783.3,302.4 783.4,303.7 783.7,305.0 784.2,306.3 784.7,307.6 785.5,308.9 786.3,310.2 787.3,311.5 788.4,312.8 789.6,314.1 790.8,315.4 792.1,316.7 793.4,318.0 794.8,319.3 796.2,320.6 797.6,321.9 799.0,323.2 800.4,324.5 801.7,325.8 803.0,327.1 804.3,328.4 805.4,329.7 806.5,331.0 807.5,332.3 808.3,333.6 809.1,334.9 809.7,336.2 810.1,337.5 810.4,338.8 810.5,340.1 810.5,418.0 806.9,425.1 729.1,425.1 725.5,418.0 725.5,340.1 725.6,338.8 725.9,337.5 726.3,336.2 726.9,334.9 727.7,333.6 728.5,332.3 729.5,331.0 730.6,329.7 731.7,328.4 733.0,327.1 734.3,325.8 735.6,324.5 737.0,323.2 738.4,321.9 739.8,320.6 741.2,319.3 742.6,318.0 743.9,316.7 745.2,315.4 746.4,314.1 747.6,312.8 748.7,311.5 749.7,310.2 750.5,308.9 751.3,307.6 751.8,306.3 752.3,305.0 752.6,303.7 752.7,302.4 752.7,284.7" fill="#17303C" stroke="#2B4A59" stroke-width="1.5"/>
+<path d="M744.4,217.4 Q768.0,231.6 791.6,217.4" fill="none" stroke="#79AFC4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-79AFC4)"/>
+<path d="M703.1,262.2 L703.1,186.7" stroke="#B7CAD3" stroke-width="1.3" marker-end="url(#a-87A2AF)" marker-start="url(#a-87A2AF)"/>
+<text x="694.8" y="219.8" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#87A2AF" text-anchor="end">vertical</text>
+<text x="694.8" y="234.8" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#87A2AF" text-anchor="end">stroke</text>
+<line x1="803.4" y1="156.0" x2="836.4" y2="156.0" stroke="#87A2AF" stroke-width="0.9"/>
+<circle cx="803.4" cy="156.0" r="2.2" fill="#B7CAD3"/>
+<text x="841.2" y="160.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#B7CAD3" text-anchor="start">head motor</text>
+<line x1="773.9" y1="226.8" x2="836.4" y2="205.6" stroke="#87A2AF" stroke-width="0.9"/>
+<circle cx="773.9" cy="226.8" r="2.2" fill="#B7CAD3"/>
+<text x="841.2" y="209.6" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#B7CAD3" text-anchor="start">spindle (rotation)</text>
+<line x1="795.1" y1="255.2" x2="836.4" y2="246.9" stroke="#87A2AF" stroke-width="0.9"/>
+<circle cx="795.1" cy="255.2" r="2.2" fill="#B7CAD3"/>
+<text x="841.2" y="250.9" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#B7CAD3" text-anchor="start">chuck</text>
+<line x1="789.2" y1="276.4" x2="836.4" y2="282.3" stroke="#87A2AF" stroke-width="0.9"/>
+<circle cx="789.2" cy="276.4" r="2.2" fill="#B7CAD3"/>
+<text x="841.2" y="286.3" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#B7CAD3" text-anchor="start">cap</text>
+<line x1="810.5" y1="370.8" x2="836.4" y2="370.8" stroke="#87A2AF" stroke-width="0.9"/>
+<circle cx="810.5" cy="370.8" r="2.2" fill="#B7CAD3"/>
+<text x="841.2" y="374.8" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#B7CAD3" text-anchor="start">bottle</text>
+<rect x="646.0" y="438.0" width="310.0" height="44.0" rx="10" fill="#18333F" stroke="#2B4A59" stroke-width="1.2"/>
+<text x="801.0" y="456.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#87A2AF" text-anchor="middle" letter-spacing="0.8">Recorded for each head</text>
+<text x="801.0" y="473.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#FFFFFF" text-anchor="middle">Signal1 – Signal4, machine and head status</text>
+</svg>
