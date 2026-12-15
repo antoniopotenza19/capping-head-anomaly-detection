@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="654" viewBox="0 0 1000 654" role="img" aria-label="Compensation rule for Signal1: three support checks, then removal capped at the head's own departure">
+<title>Compensation rule for Signal1: three support checks, then removal capped at the head's own departure</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12293A"/><stop offset="1" stop-color="#1C3542"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.045"/></pattern>
+<filter id="sh" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.28"/></filter>
+<marker id="a-79AFC4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#79AFC4"/></marker><marker id="a-E2B076" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#E2B076"/></marker><marker id="a-87A2AF" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#87A2AF"/></marker><marker id="a-D98A74" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#D98A74"/></marker><marker id="a-8DBE9B" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#8DBE9B"/></marker>
+</defs>
+<rect width="1000" height="654" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="654" rx="18" fill="url(#dots)"/>
+<rect x="32" y="30" width="22" height="3" rx="1.5" fill="#E2B076"/>
+<text x="64.0" y="36.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2B076" text-anchor="start" letter-spacing="1.6">BOUNDED COMPENSATION</text>
+<text x="32.0" y="66.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">When a shared shift is removed from Signal1</text>
+<rect x="60.0" y="100.0" width="460.0" height="61.0" rx="10" fill="#203E4D" stroke="#3A6678" stroke-width="1.2" filter="url(#sh)"/>
+<text x="290.0" y="127.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">dₕ = xₕ − μₕ</text>
+<text x="290.0" y="146.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#B7CAD3" text-anchor="middle">departure from the head's own history</text>
+<rect x="60.0" y="195.0" width="460.0" height="61.5" rx="10" fill="#3A3326" stroke="#E2B076" stroke-width="1.2" filter="url(#sh)"/>
+<text x="290.0" y="222.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#E2B076" text-anchor="middle">Peers with a valid reference:</text>
+<text x="290.0" y="241.5" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B7CAD3" text-anchor="middle">≥ 3 available and ≥ 60 % of them?</text>
+<circle cx="60.0" cy="225.8" r="11" fill="#E2B076"/>
+<text x="60.0" y="229.8" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1C3542" text-anchor="middle">1</text>
+<path d="M290.0,161.0 L290.0,193.0" fill="none" stroke="#79AFC4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-79AFC4)"/>
+<rect x="60.0" y="290.5" width="460.0" height="61.5" rx="10" fill="#3A3326" stroke="#E2B076" stroke-width="1.2" filter="url(#sh)"/>
+<text x="290.0" y="317.5" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#E2B076" text-anchor="middle">≥ 70 % of available peers agree in sign</text>
+<text x="290.0" y="337.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B7CAD3" text-anchor="middle">and lie within 2.5 own scales of the shift?</text>
+<circle cx="60.0" cy="321.2" r="11" fill="#E2B076"/>
+<text x="60.0" y="325.2" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1C3542" text-anchor="middle">2</text>
+<path d="M290.0,256.5 L290.0,288.5" fill="none" stroke="#8DBE9B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-8DBE9B)"/>
+<text x="300.0" y="277.5" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#8DBE9B" text-anchor="start">yes</text>
+<rect x="60.0" y="386.0" width="460.0" height="44.0" rx="10" fill="#3A3326" stroke="#E2B076" stroke-width="1.2" filter="url(#sh)"/>
+<text x="290.0" y="413.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#E2B076" text-anchor="middle">gₕ in the same direction as dₕ?</text>
+<circle cx="60.0" cy="408.0" r="11" fill="#E2B076"/>
+<text x="60.0" y="412.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1C3542" text-anchor="middle">3</text>
+<path d="M290.0,352.0 L290.0,384.0" fill="none" stroke="#8DBE9B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-8DBE9B)"/>
+<text x="300.0" y="373.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#8DBE9B" text-anchor="start">yes</text>
+<rect x="60.0" y="464.0" width="460.0" height="61.0" rx="10" fill="#203E4D" stroke="#3A6678" stroke-width="1.2" filter="url(#sh)"/>
+<text x="290.0" y="491.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">remove min(|dₕ|, |gₕ|)</text>
+<text x="290.0" y="510.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#B7CAD3" text-anchor="middle">the shared shift, capped at the head's own departure</text>
+<path d="M290.0,430.0 L290.0,462.0" fill="none" stroke="#8DBE9B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-8DBE9B)"/>
+<text x="300.0" y="451.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#8DBE9B" text-anchor="start">yes</text>
+<rect x="60.0" y="559.0" width="460.0" height="61.0" rx="10" fill="#22382F" stroke="#8DBE9B" stroke-width="1.2" filter="url(#sh)"/>
+<text x="290.0" y="586.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#8DBE9B" text-anchor="middle">zₕ = (dₕ − rₕ) / sₕ</text>
+<text x="290.0" y="605.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#B7CAD3" text-anchor="middle">observed value, shift and removed amount are saved</text>
+<path d="M290.0,525.0 L290.0,557.0" fill="none" stroke="#8DBE9B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-8DBE9B)"/>
+<rect x="600.0" y="195.2" width="360.0" height="61.0" rx="10" fill="#3A2A29" stroke="#D98A74" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="780.0" y="222.2" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F0B3A3" text-anchor="middle">gₕ = 0</text>
+<text x="780.0" y="241.2" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#B7CAD3" text-anchor="middle">keep dₕ in full</text>
+<path d="M520.0,225.8 L598.0,225.8" fill="none" stroke="#D98A74" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-D98A74)"/>
+<rect x="532.0" y="215.8" width="26.0" height="19.0" rx="9.5" fill="#1C3542"/>
+<text x="545.0" y="229.8" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#D98A74" text-anchor="middle">no</text>
+<path d="M520.0,321.2 L570.0,321.2" fill="none" stroke="#D98A74" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="532.0" y="311.2" width="26.0" height="19.0" rx="9.5" fill="#1C3542"/>
+<text x="545.0" y="325.2" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#D98A74" text-anchor="middle">no</text>
+<path d="M520.0,408.0 L570.0,408.0" fill="none" stroke="#D98A74" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="532.0" y="398.0" width="26.0" height="19.0" rx="9.5" fill="#1C3542"/>
+<text x="545.0" y="412.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#D98A74" text-anchor="middle">no</text>
+<path d="M570.0,408.0 L570.0,225.8" fill="none" stroke="#D98A74" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M780.0,256.2 L780.0,579.5 Q780.0,589.5 770.0,589.5 L522.0,589.5" fill="none" stroke="#D98A74" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-D98A74)"/>
+</svg>

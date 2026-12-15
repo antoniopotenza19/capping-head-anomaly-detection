@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="602" viewBox="0 0 1000 602" role="img" aria-label="Evaluability checks: readings, raw context, peers and reference; every failure keeps a reason">
+<title>Evaluability checks: readings, raw context, peers and reference; every failure keeps a reason</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12293A"/><stop offset="1" stop-color="#1C3542"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.045"/></pattern>
+<filter id="sh" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.28"/></filter>
+<marker id="a-79AFC4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#79AFC4"/></marker><marker id="a-E2B076" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#E2B076"/></marker><marker id="a-87A2AF" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#87A2AF"/></marker><marker id="a-D98A74" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#D98A74"/></marker><marker id="a-8DBE9B" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#8DBE9B"/></marker>
+</defs>
+<rect width="1000" height="602" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="602" rx="18" fill="url(#dots)"/>
+<rect x="32" y="30" width="22" height="3" rx="1.5" fill="#E2B076"/>
+<text x="64.0" y="36.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2B076" text-anchor="start" letter-spacing="1.6">EVALUABILITY</text>
+<text x="32.0" y="66.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">Four checks before a window is scored</text>
+<rect x="60.0" y="100.0" width="460.0" height="61.0" rx="10" fill="#203E4D" stroke="#3A6678" stroke-width="1.2" filter="url(#sh)"/>
+<text x="290.0" y="127.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Window endpoint</text>
+<text x="290.0" y="146.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#B7CAD3" text-anchor="middle">head h, machine m</text>
+<rect x="60.0" y="195.0" width="460.0" height="44.0" rx="10" fill="#3A3326" stroke="#E2B076" stroke-width="1.2" filter="url(#sh)"/>
+<text x="290.0" y="222.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#E2B076" text-anchor="middle">Enough valid readings since the segment start?</text>
+<circle cx="60.0" cy="217.0" r="11" fill="#E2B076"/>
+<text x="60.0" y="221.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1C3542" text-anchor="middle">1</text>
+<path d="M290.0,161.0 L290.0,193.0" fill="none" stroke="#79AFC4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-79AFC4)"/>
+<rect x="60.0" y="273.0" width="460.0" height="44.0" rx="10" fill="#3A3326" stroke="#E2B076" stroke-width="1.2" filter="url(#sh)"/>
+<text x="290.0" y="300.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#E2B076" text-anchor="middle">Raw context complete, one segment at the endpoint?</text>
+<circle cx="60.0" cy="295.0" r="11" fill="#E2B076"/>
+<text x="60.0" y="299.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1C3542" text-anchor="middle">2</text>
+<path d="M290.0,239.0 L290.0,271.0" fill="none" stroke="#8DBE9B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-8DBE9B)"/>
+<text x="300.0" y="260.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#8DBE9B" text-anchor="start">yes</text>
+<rect x="60.0" y="351.0" width="460.0" height="44.0" rx="10" fill="#3A3326" stroke="#E2B076" stroke-width="1.2" filter="url(#sh)"/>
+<text x="290.0" y="378.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#E2B076" text-anchor="middle">≥ 3 eligible peers and ≥ half of the other heads?</text>
+<circle cx="60.0" cy="373.0" r="11" fill="#E2B076"/>
+<text x="60.0" y="377.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1C3542" text-anchor="middle">3</text>
+<path d="M290.0,317.0 L290.0,349.0" fill="none" stroke="#8DBE9B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-8DBE9B)"/>
+<text x="300.0" y="338.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#8DBE9B" text-anchor="start">yes</text>
+<rect x="60.0" y="429.0" width="460.0" height="44.0" rx="10" fill="#3A3326" stroke="#E2B076" stroke-width="1.2" filter="url(#sh)"/>
+<text x="290.0" y="456.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#E2B076" text-anchor="middle">Reference centre and scale finite and non-degenerate?</text>
+<circle cx="60.0" cy="451.0" r="11" fill="#E2B076"/>
+<text x="60.0" y="455.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1C3542" text-anchor="middle">4</text>
+<path d="M290.0,395.0 L290.0,427.0" fill="none" stroke="#8DBE9B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-8DBE9B)"/>
+<text x="300.0" y="416.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#8DBE9B" text-anchor="start">yes</text>
+<rect x="60.0" y="507.0" width="460.0" height="61.0" rx="10" fill="#22382F" stroke="#8DBE9B" stroke-width="1.2" filter="url(#sh)"/>
+<text x="290.0" y="534.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#8DBE9B" text-anchor="middle">Scored</text>
+<text x="290.0" y="553.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#B7CAD3" text-anchor="middle">four inputs → network</text>
+<path d="M290.0,473.0 L290.0,505.0" fill="none" stroke="#8DBE9B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-8DBE9B)"/>
+<text x="300.0" y="494.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#8DBE9B" text-anchor="start">yes</text>
+<rect x="600.0" y="200.5" width="360.0" height="33.0" rx="9" fill="#3A2A29" stroke="#D98A74" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="616.0" y="221.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D98A74" text-anchor="start">✕</text>
+<text x="638.0" y="221.5" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#F0C2B5" text-anchor="start">window startup</text>
+<path d="M520.0,217.0 L598.0,217.0" fill="none" stroke="#D98A74" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-D98A74)"/>
+<rect x="547.0" y="207.0" width="26.0" height="19.0" rx="9.5" fill="#1C3542"/>
+<text x="560.0" y="221.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#D98A74" text-anchor="middle">no</text>
+<rect x="600.0" y="261.5" width="360.0" height="67.0" rx="9" fill="#3A2A29" stroke="#D98A74" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="616.0" y="299.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D98A74" text-anchor="start">✕</text>
+<text x="638.0" y="282.5" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#F0C2B5" text-anchor="start">incomplete raw context ·</text>
+<text x="638.0" y="299.5" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#F0C2B5" text-anchor="start">different segments at the endpoint ·</text>
+<text x="638.0" y="316.5" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#F0C2B5" text-anchor="start">data ended before the endpoint</text>
+<path d="M520.0,295.0 L598.0,295.0" fill="none" stroke="#D98A74" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-D98A74)"/>
+<rect x="547.0" y="285.0" width="26.0" height="19.0" rx="9.5" fill="#1C3542"/>
+<text x="560.0" y="299.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#D98A74" text-anchor="middle">no</text>
+<rect x="600.0" y="356.5" width="360.0" height="33.0" rx="9" fill="#3A2A29" stroke="#D98A74" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="616.0" y="377.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D98A74" text-anchor="start">✕</text>
+<text x="638.0" y="377.5" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#F0C2B5" text-anchor="start">insufficient peers</text>
+<path d="M520.0,373.0 L598.0,373.0" fill="none" stroke="#D98A74" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-D98A74)"/>
+<rect x="547.0" y="363.0" width="26.0" height="19.0" rx="9.5" fill="#1C3542"/>
+<text x="560.0" y="377.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#D98A74" text-anchor="middle">no</text>
+<rect x="600.0" y="434.5" width="360.0" height="33.0" rx="9" fill="#3A2A29" stroke="#D98A74" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="616.0" y="455.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D98A74" text-anchor="start">✕</text>
+<text x="638.0" y="455.5" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#F0C2B5" text-anchor="start">reference not scoreable</text>
+<path d="M520.0,451.0 L598.0,451.0" fill="none" stroke="#D98A74" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-D98A74)"/>
+<rect x="547.0" y="441.0" width="26.0" height="19.0" rx="9.5" fill="#1C3542"/>
+<text x="560.0" y="455.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#D98A74" text-anchor="middle">no</text>
+</svg>

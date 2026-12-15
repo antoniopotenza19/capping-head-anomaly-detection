@@ -30,8 +30,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "3019e36c200c7186ae546fbff8f16d9ff6b523edb384bea9c889b95c0a620755",
-      "bytes": 27906
+      "sha256": "7c6df95877945e83b674a97c2731e4968e70d6358a13ead1cb79cce7ee2fb5f8",
+      "bytes": 23789
     },
     {
       "path": "backend/app/__init__.py",
@@ -752,6 +752,51 @@
       "path": "docs/images/capper-overview.png",
       "sha256": "45bcb36f3c3ce6357eb710b39ea585cf1dc31e8d83f0665fa4876d10700470a2",
       "bytes": 99221
+    },
+    {
+      "path": "docs/images/diagram-architecture.svg",
+      "sha256": "8d603e692d0888d57f4ba8e59cd6fc992f676c830bab0045abf976ec22d05457",
+      "bytes": 8826
+    },
+    {
+      "path": "docs/images/diagram-compensation.svg",
+      "sha256": "8e9433d8665fc64e1120c63ab54e546cd9334757cc7a176e77c1789f6429e7e4",
+      "bytes": 10092
+    },
+    {
+      "path": "docs/images/diagram-evaluability.svg",
+      "sha256": "8317ba784d8d1175f8815fb133e8304c8dde80624b68d6e89da85f8a122e3b76",
+      "bytes": 12092
+    },
+    {
+      "path": "docs/images/diagram-interface.svg",
+      "sha256": "f68ef60769006c5a1c6432e3dd08dfc611c9c538481884917308ef0c218d386b",
+      "bytes": 10156
+    },
+    {
+      "path": "docs/images/diagram-lifecycle.svg",
+      "sha256": "ab594e23bcfe313e0287cf56ff153cb98cb9c8f6d0daf23d83979a171088f902",
+      "bytes": 10928
+    },
+    {
+      "path": "docs/images/diagram-network.svg",
+      "sha256": "36d0685ba75a31d0f409d9a0972a630cabfeaa78b8170ddad9fb7bc66ac79026",
+      "bytes": 13506
+    },
+    {
+      "path": "docs/images/diagram-overview.svg",
+      "sha256": "32192576901839f667beb964e92554486545b34f6bdb2addc6eb5d6eb66ae2f9",
+      "bytes": 11837
+    },
+    {
+      "path": "docs/images/diagram-pipeline.svg",
+      "sha256": "35843519d787881cae419a1f4cd7b76f0b1c2fb6f01aa241d50f12c214830ece",
+      "bytes": 20059
+    },
+    {
+      "path": "docs/images/diagram-recipe.svg",
+      "sha256": "b9becd28541ce5f2b05eb0499c9f082f88789ec984aac95dae5bb0d3c263e6c2",
+      "bytes": 5955
     },
     {
       "path": "docs/images/masked-training.png",

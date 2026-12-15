@@ -60,32 +60,9 @@ Each machine provides two daily Parquet sources: one measurement file per head a
 
 ## Pipeline
 
-```mermaid
-flowchart LR
-    subgraph ING["Ingestion"]
-        A1[("Hxx_YYYYMMDD.parquet<br/>per-head readings")] --> A3["Align readings and status<br/>per head and timestamp"]
-        A2[("YYYYMMDD_status.parquet<br/>controller outcome")] --> A3
-        A3 --> A4["Segment at stops, gaps,<br/>all-head Standby"]
-    end
-    subgraph WIN["Windowing"]
-        A4 --> B1["60 s window per head<br/>new endpoint every 10 s"]
-        B1 --> B2["Median of valid readings<br/>per signal"]
-    end
-    subgraph REP["Representation"]
-        B2 --> C1["Signal2 · Signal3 · Signal4<br/>x − median(peers) → robust z"]
-        B2 --> C2["Signal1<br/>individual history<br/>+ bounded compensation"]
-    end
-    subgraph SCO["Scoring"]
-        C1 --> D["z ∈ ℝ⁴"]
-        C2 --> D
-        D --> E1["AE seed 42"] & E2["AE seed 2026"] & E3["AE seed 7"]
-        E1 & E2 & E3 --> F["S = mean of the three<br/>per-window MSEs"]
-    end
-    F --> G{"S > τₘ ?"}
-    G -- yes --> H["Alert"]
-    G -- no --> I["Below threshold"]
-    B2 -. "missing input,<br/>peer or reference" .-> N["Unevaluable<br/>reason recorded"]
-```
+<p align="center">
+  <img src="docs/images/diagram-pipeline.svg" alt="Pipeline: ingestion, windowing, representation and scoring, then the threshold decision" width="100%">
+</p>
 
 | Stage | Operation | Module (`backend/app/anomaly_detection/`) |
 | --- | --- | --- |
@@ -103,18 +80,9 @@ flowchart LR
 
 A window covers 60 s of one head, and a new endpoint is produced every 10 s, so consecutive windows overlap by 50 s. Each signal is summarised by the median of its valid readings. The minimum count of readings for a head is $\max(3, \lfloor \tfrac{1}{2}\,\tilde n_h \rfloor)$, where $\tilde n_h$ is that head's median positive count on the fitting data. A window is scored only when all four inputs and their reference scales are valid. Every other window keeps an explicit reason:
 
-```mermaid
-flowchart TD
-    W["Window endpoint<br/>head h, machine m"] --> Q1{"Enough valid readings<br/>since the segment start?"}
-    Q1 -- no --> R1["window startup"]
-    Q1 -- yes --> Q2{"Raw context complete and<br/>a single segment at the endpoint?"}
-    Q2 -- no --> R2["incomplete raw context ·<br/>different segments at the endpoint ·<br/>data ended before the endpoint"]
-    Q2 -- yes --> Q3{"≥ 3 eligible peers and ≥ half<br/>of the other expected heads?"}
-    Q3 -- no --> R3["insufficient peers"]
-    Q3 -- yes --> Q4{"Reference centre and scale<br/>finite and non-degenerate?"}
-    Q4 -- no --> R4["reference not scoreable"]
-    Q4 -- yes --> OK["Four inputs → scored"]
-```
+<p align="center">
+  <img src="docs/images/diagram-evaluability.svg" alt="Evaluability checks: readings, raw context, peers and reference; every failure keeps a reason" width="100%">
+</p>
 
 An unevaluable window is reported separately. It is never counted as a normal window.
 
@@ -146,18 +114,9 @@ $$
 
 Here $g_h$ is the median of the eligible peers' departures from their own references at the same endpoint; the target head is excluded. $g_h$ is set to 0 whenever the support checks fail. The inner `max` removes only a shift in the head's own direction. The outer `min` caps the removal at the head's actual departure, so any excess beyond the group's movement stays visible.
 
-```mermaid
-flowchart TD
-    A["dₕ = xₕ − μₕ<br/>departure from own history"] --> B{"Peers with a valid reference:<br/>≥ 3 available and ≥ 60 % of them?"}
-    B -- no --> K["gₕ = 0 · keep dₕ in full"]
-    B -- yes --> C{"≥ 70 % of the available peers agree in sign<br/>and lie within 2.5 of their own scales<br/>of the proposed shift?"}
-    C -- no --> K
-    C -- yes --> D{"gₕ in the same direction as dₕ?"}
-    D -- no --> K
-    D -- yes --> E["remove min(|dₕ|, |gₕ|)"]
-    E --> F["zₕ = (dₕ − rₕ) / sₕ<br/>observed value, shift and removed amount are saved"]
-    K --> F
-```
+<p align="center">
+  <img src="docs/images/diagram-compensation.svg" alt="Compensation rule for Signal1: three support checks, then removal capped at the head's own departure" width="100%">
+</p>
 
 <p align="center">
   <img src="docs/images/shift-compensation.png" alt="Four cases of the compensation rule: head moves further than the group, less than the group, against the group, or peers do not agree" width="90%">
@@ -168,23 +127,9 @@ flowchart TD
 
 One network is shared by all machines. The references stay local to each head, so the inputs from every machine are already expressed relative to the head that produced them.
 
-```mermaid
-flowchart TB
-    subgraph ENC["Encoder"]
-        direction LR
-        Z["z ∈ ℝ⁴<br/>S1 · S2 ·<br/>S3 · S4"] --> L1["Linear 4→8"]
-        M["mask indicator ∈ {0,1}⁴<br/>(training only)"] --> P["Linear 4→8, no bias<br/>zero-initialised"]
-        L1 --> ADD(("+"))
-        P --> ADD
-        ADD --> N1["LayerNorm(8)"] --> G1["GELU"] --> L2["Linear 8→2"]
-    end
-    L2 --> LAT["latent ℓ ∈ ℝ² · bottleneck"]
-    LAT --> L3
-    subgraph DEC["Decoder"]
-        direction LR
-        L3["Linear 2→8"] --> N2["LayerNorm(8)"] --> G2["GELU"] --> L4["Linear 8→4<br/>linear output"] --> ZH["ẑ ∈ ℝ⁴"]
-    end
-```
+<p align="center">
+  <img src="docs/images/diagram-network.svg" alt="Network: encoder 4 to 8 to 2 with LayerNorm and GELU, mask projection added before the first LayerNorm, decoder 2 to 8 to 4" width="100%">
+</p>
 
 **Masked training.** About 25% of the training windows stay intact. In the remaining 75%, one of the four inputs is replaced by a learned per-signal value, and an explicit mask indicator is projected (bias-free linear layer) and added to the first hidden layer before LayerNorm. The target is always the four original values. This forces the network to estimate each signal from the other three, instead of learning a near-identity map through the bottleneck. With $e_j = \hat z_j - z_j$ and hidden input $a$:
 
@@ -226,24 +171,9 @@ $$
 
 $\tau_m$ is read by linear interpolation at $p = 0.99$. A window is an alert when $S > \tau_m$ (strictly); a score equal to the threshold is not an alert. Thresholds are stored before any evaluation, and a new machine never inherits another machine's threshold.
 
-```mermaid
-flowchart LR
-    subgraph T["Fit (offline)"]
-        F1["FLAG0 fit windows<br/>M0 M1 M2 M5"] --> F2["robust references<br/>per head"]
-        F2 --> F3["masked training<br/>× 3 seeds"]
-    end
-    subgraph V["Validation"]
-        F3 --> V1["intact validation windows<br/>→ early stopping"]
-    end
-    subgraph C["Calibration (per machine)"]
-        V1 --> C1["FLAG0 calibration windows<br/>→ S per window"]
-        C1 --> C2["head-weighted q99<br/>→ τₘ"]
-    end
-    subgraph I["Inference (frozen)"]
-        C2 --> I1["new day → z → S"]
-        I1 --> I2{"S > τₘ"}
-    end
-```
+<p align="center">
+  <img src="docs/images/diagram-lifecycle.svg" alt="Lifecycle: offline fit on M0 M1 M2 M5, validation, per-machine calibration, frozen inference" width="100%">
+</p>
 
 ## Delivered model
 
@@ -285,28 +215,17 @@ npm start
 
 Everything runs locally:
 
-```mermaid
-flowchart LR
-    U(["Browser<br/>127.0.0.1:5195"]) <--> GW["Node.js gateway<br/>scripts/portal-server.mjs<br/>allow-listed routes only"]
-    GW <--> BE["FastAPI backend<br/>127.0.0.1:8028<br/>hash checks · inference · receipts"]
-    BE --> M[("models/final<br/>weights · references · thresholds")]
-    BE --> R[("raw files<br/>measurements · status")]
-    BE --> O[("results folder<br/>separate from the inputs")]
-```
+<p align="center">
+  <img src="docs/images/diagram-architecture.svg" alt="Local architecture: browser, Node.js gateway with allow-listed routes, FastAPI backend, model package, raw files and results folder" width="100%">
+</p>
 
 ## Scoring new data
 
 The model stays frozen. Weights, references and thresholds never change, and nothing is trained from the interface. The UI is in Italian, so its labels are quoted below as they appear on screen.
 
-```mermaid
-flowchart TD
-    S1["1 · Folders (Cartelle)<br/>measurements, status, model archive, results destination"] --> S2["2 · New files (Nuovi file)<br/>names, sizes and dates of the files that arrived"]
-    S2 --> S3["3 · Central configuration<br/>period, machines, compatibility confirmation<br/>«Salva configurazione»"]
-    S3 --> S4["4 · Preflight («Verifica dati»)<br/>dates ready and rejected, no computation"]
-    S4 --> S5["5 · Inference-only confirmation<br/>«Avvia analisi» · progress under local jobs"]
-    S5 --> S6["6 · Saved analyses (Analisi salvate)<br/>«Apri risultati» → «Vedi grafici»"]
-    S5 -. "stop at end of date / resume<br/>verified dates are not recomputed" .-> S5
-```
+<p align="center">
+  <img src="docs/images/diagram-interface.svg" alt="Interface flow in six steps: folders, new files, configuration, preflight, inference-only run with stop and resume, saved analyses" width="100%">
+</p>
 
 <p align="center">
   <img src="docs/images/app-saved-analysis.png" alt="Saved analysis in the application: per-head tiles, score, threshold and windows above threshold" width="90%">
@@ -357,10 +276,9 @@ The synthetic run uses a single epoch. It shows that the chain executes end to e
 
 A new run repeats the whole chain (references, preparation, three networks, thresholds and evaluation) in a **new folder**. It never overwrites `models/final`. A JSON recipe describes it and splits time into four disjoint, ordered periods:
 
-```mermaid
-flowchart LR
-    F["<b>fit</b><br/>robust references<br/>and network weights"] --> V["<b>validation</b><br/>early stopping on<br/>intact windows"] --> C["<b>calibration</b><br/>head-weighted q99<br/>per machine"] --> E["<b>evaluation</b><br/>scores and alerts<br/>with frozen τ"]
-```
+<p align="center">
+  <img src="docs/images/diagram-recipe.svg" alt="Recipe periods: fit, validation, calibration, evaluation" width="100%">
+</p>
 
 ```text
 runs/trial_01/
@@ -404,31 +322,9 @@ The recipe's `training` block accepts only six keys: `batch_size`, `max_epochs`,
     └── images/                   # figures used in this README
 ```
 
-```mermaid
-mindmap
-  root((capping-head<br/>anomaly detection))
-    Representation
-      60 s windows · 10 s stride
-      peer residual + median/MAD
-      S1 history + bounded compensation
-      unevaluable reasons
-    Model
-      4→8→2→8→4 · LayerNorm · GELU
-      masked objective · visible weight 0.1
-      machine/head-balanced weights
-      3 seeds · mean MSE
-    Decision
-      head-weighted q99 per machine
-      alert if S > τ
-    Operation
-      hash-pinned package
-      plan → preflight → execute
-      resume per verified day
-    Reproduction
-      recipe: fit · validation · calibration · evaluation
-      FREEZE.json before results
-      COMPLETE.json manifest
-```
+<p align="center">
+  <img src="docs/images/diagram-overview.svg" alt="Overview: representation, model, decision, operation and reproduction" width="100%">
+</p>
 
 ## Where to start in the code
 

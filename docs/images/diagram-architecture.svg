@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-label="Local architecture: browser, Node.js gateway with allow-listed routes, FastAPI backend, model package, raw files and results folder">
+<title>Local architecture: browser, Node.js gateway with allow-listed routes, FastAPI backend, model package, raw files and results folder</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12293A"/><stop offset="1" stop-color="#1C3542"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.045"/></pattern>
+<filter id="sh" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.28"/></filter>
+<marker id="a-79AFC4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#79AFC4"/></marker><marker id="a-E2B076" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#E2B076"/></marker><marker id="a-87A2AF" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#87A2AF"/></marker><marker id="a-D98A74" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#D98A74"/></marker><marker id="a-8DBE9B" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#8DBE9B"/></marker>
+</defs>
+<rect width="1000" height="390" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="390" rx="18" fill="url(#dots)"/>
+<rect x="32" y="30" width="22" height="3" rx="1.5" fill="#E2B076"/>
+<text x="64.0" y="36.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2B076" text-anchor="start" letter-spacing="1.6">LOCAL APPLICATION</text>
+<text x="32.0" y="66.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">Everything runs on 127.0.0.1</text>
+<rect x="32.0" y="114.0" width="190.0" height="74.0" rx="37" fill="#203E4D" stroke="#79AFC4" stroke-width="1.2" filter="url(#sh)"/>
+<text x="127.0" y="146.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Browser</text>
+<text x="127.0" y="166.0" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="400" fill="#79AFC4" text-anchor="middle">127.0.0.1:5195</text>
+<rect x="292.0" y="104.0" width="290.0" height="94.0" rx="10" fill="#203E4D" stroke="#3A6678" stroke-width="1.2" filter="url(#sh)"/>
+<text x="437.0" y="139.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Node.js gateway</text>
+<text x="437.0" y="158.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#B7CAD3" text-anchor="middle">scripts/portal-server.mjs</text>
+<text x="437.0" y="175.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#B7CAD3" text-anchor="middle">allow-listed routes only</text>
+<rect x="652.0" y="104.0" width="316.0" height="94.0" rx="10" fill="#3A3326" stroke="#E2B076" stroke-width="1.2" filter="url(#sh)"/>
+<text x="810.0" y="139.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#E2B076" text-anchor="middle">FastAPI backend</text>
+<text x="810.0" y="158.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#B7CAD3" text-anchor="middle">127.0.0.1:8028</text>
+<text x="810.0" y="175.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#B7CAD3" text-anchor="middle">hash checks · inference · receipts</text>
+<path d="M226,144 L288,144" stroke="#79AFC4" stroke-width="1.6" marker-end="url(#a-79AFC4)" marker-start="url(#a-79AFC4)"/>
+<path d="M226,158 L288,158" stroke="#79AFC4" stroke-opacity="0" stroke-width="1"/>
+<path d="M586,144 L648,144" stroke="#79AFC4" stroke-width="1.6" marker-end="url(#a-79AFC4)" marker-start="url(#a-79AFC4)"/>
+<path d="M586,158 L648,158" stroke="#79AFC4" stroke-opacity="0" stroke-width="1"/>
+<text x="257.0" y="134.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#87A2AF" text-anchor="middle" letter-spacing="1.2">HTTP</text>
+<text x="617.0" y="134.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#87A2AF" text-anchor="middle" letter-spacing="1.2">HTTP</text>
+<path d="M278,263 a105.0,9 0 0 1 210,0 v66 a105.0,9 0 0 1 -210,0 z" fill="#203E4D" stroke="#3A6678" stroke-width="1.2" filter="url(#sh)"/>
+<ellipse cx="383.0" cy="263" rx="105.0" ry="9" fill="#2A5062" stroke="#3A6678" stroke-width="1.2"/>
+<text x="383.0" y="304.0" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">models/final</text>
+<text x="383.0" y="322.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#87A2AF" text-anchor="middle">weights · references · thresholds</text>
+<path d="M810.0,198.0 L810.0,216.0 Q810.0,224.0 802.0,224.0 L391.0,224.0 Q383.0,224.0 383.0,232.0 L383.0,252.0" fill="none" stroke="#79AFC4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-79AFC4)"/>
+<path d="M518,263 a105.0,9 0 0 1 210,0 v66 a105.0,9 0 0 1 -210,0 z" fill="#203E4D" stroke="#3A6678" stroke-width="1.2" filter="url(#sh)"/>
+<ellipse cx="623.0" cy="263" rx="105.0" ry="9" fill="#2A5062" stroke="#3A6678" stroke-width="1.2"/>
+<text x="623.0" y="304.0" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">raw files</text>
+<text x="623.0" y="322.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#87A2AF" text-anchor="middle">measurements · status</text>
+<path d="M810.0,198.0 L810.0,216.0 Q810.0,224.0 802.0,224.0 L631.0,224.0 Q623.0,224.0 623.0,232.0 L623.0,252.0" fill="none" stroke="#79AFC4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-79AFC4)"/>
+<path d="M758,263 a105.0,9 0 0 1 210,0 v66 a105.0,9 0 0 1 -210,0 z" fill="#203E4D" stroke="#3A6678" stroke-width="1.2" filter="url(#sh)"/>
+<ellipse cx="863.0" cy="263" rx="105.0" ry="9" fill="#2A5062" stroke="#3A6678" stroke-width="1.2"/>
+<text x="863.0" y="304.0" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">results</text>
+<text x="863.0" y="322.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#87A2AF" text-anchor="middle">separate from the inputs</text>
+<path d="M810.0,198.0 L810.0,216.0 Q810.0,224.0 818.0,224.0 L855.0,224.0 Q863.0,224.0 863.0,232.0 L863.0,252.0" fill="none" stroke="#E2B076" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-E2B076)"/>
+<text x="383.0" y="364.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#87A2AF" text-anchor="middle" font-style="italic">read-only, hash-verified</text>
+<text x="623.0" y="364.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#87A2AF" text-anchor="middle" font-style="italic">read-only</text>
+<text x="863.0" y="364.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#E2B076" text-anchor="middle" font-style="italic">the only folder written</text>
+</svg>
